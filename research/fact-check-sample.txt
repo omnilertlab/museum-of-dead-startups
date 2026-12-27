@@ -1,0 +1,227 @@
+
+### theGlobe.com (1995-2008) causes=['market-crash', 'no-market-need'] funding=27900000
+  OBIT: An early social networking site founded by Cornell students whose 1998 IPO posted the largest first-day gain in history to that date.
+     SRC: A social networking service, theGlobe.com made headlines by going public on November 13, 1998 and posting the largest first day gain of any IPO in history up to that date.
+     SRC: theGlobe.com was an internet startup founded in 1995 by Cornell students Stephan Paternot and Todd Krizelman.
+  OBIT: Its stock collapsed after the bubble, and it ceased operations in 2008.
+     SRC: Part of the dot-com bubble, the company's stock price collapsed the next year, and the company retrenched for several years before ceasing operations in 2008.
+     SRC: Subsequently, the magazines stopped publication, Chips & Bits' home page announced the site's closing, and GloPhone ceased operations on March 13, 2007.
+
+### Zilingo (2015-2022) causes=['founder-conflict', 'ran-out-of-cash'] funding=226000000
+  OBIT: A Southeast Asian fashion e-commerce and supply-chain platform once valued close to $1 billion.
+     SRC: The company started off as a B2C long-tail fashion marketplace leveraging Southeast Asia's growing internet connectivity to bring small merchants from the street markets of Bangkok and Jakarta into the e-commerce fold.
+     SRC: Their fashion platform took a cut whenever it was used to broker a deal or make a sale, as part of the company vision of making the fashion supply chain a levelled playing field.
+  OBIT: It ceased operations in 2022 amid scandal and mismanagement and entered liquidation in February 2023.
+     SRC: The company once valued at close to one billion dollars ceased operations in 2022 amidst scandal and mismanagement.
+     SRC: It entered liquidation in February 2023 with sources indicating there was nothing left to be recovered.
+
+### Turntable.fm (2011-2013) causes=['regulation'] funding=7000000
+  OBIT: A social music site where users took turns as DJs in virtual rooms.
+     SRC: == Usage == Turntable.fm combined "music-streaming, chat rooms, and voting" by simulating a virtual environment filled with audience members and DJs represented by player avatars.
+     SRC: Turntable.fm was a social media website that allowed users to collaboratively stream music.
+  OBIT: Its music licensing limited it to users in the United States, and it shut down in December 2013.
+     SRC: The site shut down in December 2013.
+     SRC: The company used the Digital Millennium Copyright Act to license the music that was played on the website; because of this, only individuals from the United States were allowed to use the service.
+
+### Quibi (2018-2020) causes=['no-market-need', 'premature-scaling'] funding=1750000000
+  OBIT: A Hollywood-backed streaming service built for 10-minute 'quick bites' watched on phones.
+     SRC: The service targeted a younger demographic, with content delivered in 10-minute episodes called "quick bites" (with the name Quibi derived from "QUI-ck BI-tes").
+     SRC: Moves were made to adjust the service by allowing users to share content on social media platforms and to watch shows on televisions in addition to phones.
+  OBIT: It launched in April 2020 and shut down in December 2020 after falling short of its subscriber projections;
+     SRC: It launched in April 2020, but shut down in December 2020 after falling short of its subscriber projections.
+     SRC: On October 22, it was announced that Quibi would officially shut down "on or around" December 1.
+  OBIT: its content library was later sold to Roku for less than $100 million.
+     SRC: Roku acquired the content from Quibi for an amount less than $100 million, with the condition that the content would remain in their short-form format.
+     SRC: In January 2021, Quibi's content library was sold to Roku, Inc.
+
+### Wonga (2006-2018) causes=['regulation'] funding=73000000
+  OBIT: A British payday lender offering short-term, high-cost loans online.
+     SRC: The company focused on offering short-term, high-cost loans to customers via online applications, and began processing its first loans in 2007.
+     SRC: Mark Lyonette of Association of British Credit Unions said that although credit unions now provided 90 million loans in the United States, they were not able to match the "sophisticated automation and credit scoring behind the sce
+  OBIT: Scrutiny from the Financial Conduct Authority, losses from 2015 and a surge of customer compensation claims ended in administration on 30 August 2018.
+     SRC: By 2015, the company began to incur losses, which were further increased by discontinuation of sponsorship deals, a data breach in 2017, and a surge of customer compensation claims.
+     SRC: The company blamed the cut in profits to "remediation costs" - compensation paid to customers - which in total cost the company £18.8m, and predicted its profitability would be reduced through new controls set out by the Financial
+
+### Britishvolt (2019-2023) causes=['ran-out-of-cash'] funding=100000000
+  OBIT: A UK battery startup that began building a gigafactory in Blyth in 2021.
+     SRC: It began construction of a gigafactory at Blyth in northeast England in 2021, but work was halted in August 2022 due to funding difficulties.
+     SRC: On 24 January 2023, a non-binding offer for Britishvolt was made by Geelong, Australia-based startup Recharge Industries (a subsidiary of Scale Facilitation Partners LLC), which had earlier partnered with North America's lithium-i
+  OBIT: Construction halted in August 2022 due to funding difficulties, and it went into administration on January 17, 2023.
+     SRC: It began construction of a gigafactory at Blyth in northeast England in 2021, but work was halted in August 2022 due to funding difficulties.
+     SRC: The company went into administration on 17 January 2023.
+
+### Bench (2012-2024) causes=['ran-out-of-cash'] funding=100000000
+  OBIT: A Vancouver bookkeeping service combining software with in-house bookkeepers for small businesses.
+     SRC: Bench Accounting (branded as Bench) is a fintech company that uses proprietary software to automate bookkeeping and provide financial statements for small business owners.
+     SRC: Bench's core product is online bookkeeping software paired with in-house bookkeepers.
+  OBIT: In December 2024 it shut down abruptly without advance notice to employees, telling customers the platform would be immediately inaccessible;
+     SRC: However, in December 2024, Bench abruptly shut down without advance notice to employees.
+     SRC: == Bankruptcy and Acquisition == On December 27, 2024, Bench Accounting emailed its customers and posted a notice on its website stating that the platform would be immediately inaccessible.
+  OBIT: it was later acquired and resumed operations.
+     SRC: After shutting down in December 2024, Bench Accounting was acquired by Employer.com, an HR tech company that previously did not specialize in accounting, and subsequently resumed operations in January 2025, operating under the Ben
+     SRC: On December 30, 2024, it was announced that Bench would be acquired by Employer.com.
+
+### Mt. Gox (2010-2014) causes=['fraud', 'product-failure'] funding=None
+  OBIT: A Tokyo bitcoin exchange that handled over 70% of bitcoin transactions by early 2014.
+     SRC: Launched in 2010, it was handling over 70% of all bitcoin transactions worldwide by early 2014, when it abruptly ceased operations amid revelations of its involvement in the loss/theft of hundreds of thousands of bitcoin, then wor
+     SRC: Gox was a bitcoin exchange based in Shibuya, Tokyo, Japan.
+  OBIT: It suspended trading and filed for bankruptcy after losing around 750,000 customer bitcoins;
+     SRC: Gox suspended trading, closed its website and exchange service, and filed for bankruptcy protection from creditors.
+     SRC: === February 2014: Trading suspended === Customer complaints about long delays were mounting as of February 2014, with more than 3,300 posts in a thread about the topic on the Bitcoin Talk online forum.
+  OBIT: CEO Mark Karpelès was later found guilty of falsifying data.
+     SRC: On 14 March 2019, the Tokyo District Court found Karpelès guilty of falsifying data to inflate Mt.
+     SRC: Gox and the subsequent arrest and conviction of former CEO Mark Karpelès led Japan to create the first formal regulations for cryptocurrency exchanges and virtual currencies.
+
+### Gowalla (2007-2012) causes=['competition', 'acquired-and-shut'] funding=8400000
+  OBIT: A location-based check-in app.
+     SRC: Gowalla is a location-based social networking service.
+     SRC: == See also == Geosocial networking Location-based service == References ==
+  OBIT: Facebook acquired it in December 2011 and the service closed in 2012 (it was relaunched in 2023).
+     SRC: It was acquired by Facebook on December 2, 2011, for an undisclosed sum Gowalla, Inc.
+     SRC: It originally launched in 2007 and closed in 2012, but was relaunched on March 10, 2023.
+
+### Wunderlist (2011-2020) causes=['acquired-and-shut'] funding=19000000
+  OBIT: A popular to-do app from Berlin's 6Wunderkinder, acquired by Microsoft in 2015 when it had over 13 million users.
+     SRC: The company was acquired by Microsoft in June 2015, at which time the app had over 13 million users.
+     SRC: On June 1, 2015, it was announced that Microsoft had acquired 6Wunderkinder, makers of Wunderlist, for between US$100 million and US$200 million (~$265 million in 2025).
+  OBIT: Microsoft replaced it with Microsoft To Do and shut it down.
+     SRC: In April 2017, Microsoft announced that Wunderlist would eventually be discontinued in favor of Microsoft To Do, a new multi-platform app developed by the Wunderlist team that has direct integration with the company's Office 365 s
+     SRC: On December 6, 2019, Microsoft announced that it would shut down Wunderlist on May 6, 2020.
+
+### Vine (2012-2017) causes=['acquired-and-shut', 'competition'] funding=None
+  OBIT: A six-second looping video app bought by Twitter four months after it was founded, for $30 million.
+     SRC: (now X), four months later for $30 million.
+     SRC: Although the app still enabled users to record six-second videos, they could only be shared on Twitter or saved on a camera roll.
+  OBIT: It competed with Instagram and Snapchat;
+     SRC: Vine then competed with other social media services such as Instagram and Snapchat.
+     SRC: Platforms such as Instagram began to introduce their own takes on the short video angle, such as Instagram Video where users were able to upload 15-second videos to their profiles.
+  OBIT: Twitter disabled uploads in October 2016 and shut Vine down in January 2017.
+     SRC: Twitter officially shut down Vine on January 17, 2017, and the app's overall leftover function was discontinued a few months later.
+     SRC: On December 16, 2016, it was announced that the Vine mobile app would remain operational as a standalone service, allowing users to publish their videos directly to Twitter instead of Vine; the Vine community website would shut do
+
+### Zume (2015-2023) causes=['pivot-gone-wrong', 'unit-economics'] funding=375000000
+  OBIT: Founded in 2015 as Zume Pizza, an automated pizza business.
+     SRC: Founded in 2015 as an automated pizza parlor, in 2020 the company shifted to food packaging and delivery logistics.
+     SRC: == History == Zume was founded in 2015 as Zume Pizza by Chairman and CEO Alex Garden and Julia Collins.
+  OBIT: In 2020 it shifted to food packaging and delivery logistics, and it shut down in June 2023.
+     SRC: Founded in 2015 as an automated pizza parlor, in 2020 the company shifted to food packaging and delivery logistics.
+     SRC: It subsequently also began selling food packaging; it holds patents for sustainable food-delivery boxes.
+
+### Doppler Labs (2013-2017) causes=['ran-out-of-cash', 'competition'] funding=50000000
+  OBIT: An audio-tech company that made the Here One wireless smart earbuds.
+     SRC: The company designed and manufactured in-ear computing technology, including earplugs and Wireless smart earbuds.
+     SRC: In July 2016, Doppler Labs Labs launched Here Active Listening at the Coachella Valley Music and Arts Festival and in 2017 launched its flagship product Here One, a pair of wireless smart earbuds that allowed users to selectively 
+  OBIT: It shut down in 2017, citing problems raising Series C funding, after Apple had removed the headphone jack and launched AirPods.
+     SRC: The company cited problems raising additional Series C funding as the reason for the company shutting down.
+     SRC: With Apple's removal of the headphone jack, the launch of the AirPods, and the prevalence of Alexa, the smart earbud category that Doppler helped create was expected to become a $40 billion industry by 2020.
+
+### Synapse (2014-2024) causes=['product-failure', 'ran-out-of-cash'] funding=51000000
+  OBIT: A banking-as-a-service company backed by Andreessen Horowitz that sat between banks and fintech apps serving about 10 million customers.
+     SRC: The company was backed by Andreessen Horowitz and raised $51 million from investors.
+     SRC: The company had 100 direct business relationships with financial technology companies including Dave and Honey, indirectly serving 10 million retail customers through those relationships.
+  OBIT: It filed for bankruptcy in April 2024;
+     SRC: It was founded by Sankaet Pathak and Bryan Keltner in 2014 and filed for bankruptcy in April 2024.
+     SRC: The company filed for Chapter 11 bankruptcy protection in April 2024.
+  OBIT: the trustee found a shortfall of at least $65 million between its records and the banks', and many end customers lost access to deposits.
+     SRC: In May 2024, former FDIC Chair Jelena McWilliams, appointed as bankruptcy trustee, said there was a shortfall between Synapse's records and those of the banks, estimated at $65 million to $96 million.
+     SRC: It cited the shortfall between the Synapse's records and the records of the banks which held the funds.
+
+### Fisker Automotive (2007-2013) causes=['product-failure', 'ran-out-of-cash'] funding=1000000000
+  OBIT: Maker of the Fisker Karma plug-in hybrid.
+     SRC: It produced the Fisker Karma, which was one of the world's first production luxury plug-in hybrid electric vehicles.
+     SRC: Wanxiang Group then transformed the assets of Fisker Automotive into a new company named Karma Automotive, thus launching the Karma Revero plug-in hybrid car based on the Fisker Karma.
+  OBIT: It missed production targets, lost its battery supplier when A123 went bankrupt, and filed for bankruptcy in 2013;
+     SRC: Fisker's problems started with a recall of its battery by supplier A123 systems in December 2011, followed by a second recall in March 2012, and eventually A123 Systems' bankruptcy in August 2012.
+     SRC: However, the A123 battery failure and its resulting recall, and the eventual bankruptcy of the battery supplier, led to significant problems and added cost to the manufacture of the Karma model, finally resulting in Fisker's bankr
+  OBIT: the government took a $139 million loss on its loan.
+     SRC: The company's federal loan was suspended in 2011; the government recovered some of the invested funds, but nevertheless took a $139 million loss.
+     SRC: Insurer XL Insurance America initially denied the roughly US$30 million loss claim and was subsequently sued by Fisker in New York State Supreme Court.
+
+### Humane (2018-2025) causes=['product-failure', 'acquired-and-shut'] funding=230000000
+  OBIT: A company founded by two former Apple employees that built the AI Pin, a wearable voice assistant.
+     SRC: The company designed and developed the AI Pin, a wearable voice-operated virtual assistant device, which started shipping in April 2024 but received poor reviews.
+     SRC: === Design === The AI Pin is a wearable device consisting of two separate parts-the front processing units and the rear battery.
+  OBIT: The device started shipping in April 2024 to poor reviews;
+     SRC: The company designed and developed the AI Pin, a wearable voice-operated virtual assistant device, which started shipping in April 2024 but received poor reviews.
+     SRC: The device began shipping in April 2024.
+  OBIT: in February 2025 HP bought most of the company and the AI Pin was discontinued.
+     SRC: In February 2025, Humane announced it had stopped selling the AI Pin and existing devices would no longer connect to the company's servers after 12:00 AM San Francisco time on February 28.
+     SRC: In February 2025, it was announced that HP would acquire most of Humane Inc.
+
+### Excite@Home (1996-2002) causes=['market-crash', 'founder-conflict'] funding=100000000
+  OBIT: A high-speed cable-internet provider that acquired the web portal Excite in 1999 in a $6.7 billion merger.
+     SRC: The $6.7 billion merger became one of the largest mergers of two Internet companies ever; the combined entity would marry @Home's profitable high-speed Internet network of @Home and expand its existing Home.com portal with Excite'
+     SRC: @Home Network was an American high-speed cable Internet service provider from 1996 to 2002.
+  OBIT: It served 4.1 million subscribers at its peak but filed for bankruptcy in 2001.
+     SRC: At the company's peak, it provided high-speed Internet service for 4.1 million subscribers in the United States, Canada, Japan, Australia, and the Benelux nations (Belgium, Netherlands, Luxembourg).
+     SRC: In 2001, the original US company filed for bankruptcy in the US courts.
+
+### Boo.com (1998-2000) causes=['premature-scaling', 'product-failure'] funding=135000000
+  OBIT: A London fashion e-commerce site that launched in autumn 1999 after several publicised delays, with technology for viewing products on 3D models.
+     SRC: After several highly publicized delays, Boo.com launched in the autumn of 1999 selling branded fashion apparel on the Internet.
+     SRC: Boo.com also developed technology that allowed online customers to put their chosen products onto 3D models and inspect the result.
+  OBIT: It spent $135 million of venture capital in 18 months and was placed into receivership in May 2000.
+     SRC: The company spent $135 million of venture capital in just 18 months, and was placed into receivership on 18 May 2000 and liquidated.
+     SRC: === Excessive expenditure on marketing === Within 18 months, $135 million was spent on marketing by Boo.com.
+
+### Pear Therapeutics (2013-2023) causes=['regulation', 'unit-economics'] funding=175000000
+  OBIT: A Boston pioneer of prescription digital therapeutics, apps cleared by the FDA for substance use disorder, opioid use disorder and insomnia.
+     SRC: In addition to a substance use disorder product, Pear has also received FDA clearance for two other digital therapeutics, one for opioid use disorder and another that treats insomnia.
+     SRC: The assets of prescription digital therapeutics maker Pear Therapeutics have been broken up and sold at auction for $6.05 million after the company filed for bankruptcy in April.
+  OBIT: Prescriptions grew, but it had less success convincing insurers to cover the products.
+     SRC: Despite boosting the number of prescriptions for its digital therapeutics since their respective launches, Pear has had less success convincing insurance companies to cover the products.
+     SRC: The Business Combination only raised $175 million, which was less than half of the expected $400 million in capital raising.
+  OBIT: Its December 2021 SPAC merger raised $175 million, less than half the $400 million expected;
+     SRC: The Business Combination only raised $175 million, which was less than half of the expected $400 million in capital raising.
+     SRC: That deal raised only $175 million, considerably less than the expected $400 million, the company said in the documents.
+  OBIT: it filed for Chapter 11 in April 2023 and its assets were auctioned for $6.05 million.
+     SRC: The assets of prescription digital therapeutics maker Pear Therapeutics have been broken up and sold at auction for $6.05 million after the company filed for bankruptcy in April.
+     SRC: Last month, Pear filed for Chapter 11 bankruptcy and announced it was seeking a sale of its business or assets.
+
+### Essential (2015-2020) causes=['competition', 'no-market-need'] funding=None
+  OBIT: A smartphone company founded by Android co-founder Andy Rubin.
+     SRC: == History == The company was established in Palo Alto on November 9, 2015, by Android co-founder Andy Rubin, with funding from Playground Global.
+     SRC: Essential Products (marketed as Essential) was an American technology company and manufacturer founded on November 9, 2015, by Andy Rubin and based in Palo Alto.
+  OBIT: Its Essential Phone was sold only in the United States and Canada.
+     SRC: The device is upgradable to Android 10, and was only sold in the United States and Canada.
+     SRC: The company developed, manufactured, and sold Essential Phone and accessories for it, including 360 Camera for Essential Phone.
+  OBIT: The company closed on February 12, 2020, saying there was 'no clear path' to deliver its next handset to customers.
+     SRC: The company closed on February 12, 2020, stating that it was developing a new handset, but that there was "no clear path to deliver it to customers".
+     SRC: But, the new product never hit the market, as on February 12, 2020, the company announced that it was ceasing operations because there was "no clear way to deliver ['Gem'] to customers".
+
+### Path (2010-2018) causes=['competition', 'no-market-need'] funding=25000000
+  OBIT: A private, small-circle social network founded by Shawn Fanning and ex-Facebook executive Dave Morin.
+     SRC: Based in San Francisco, California, the company was founded by Shawn Fanning and former Facebook executive Dave Morin.
+     SRC: Path initially limited each user's social network to 50 friends in order to encourage greater sharing of personal information by keeping it private to a person's inner circle of social contacts.
+  OBIT: It reportedly turned down a $100 million offer from Google in 2011, was sold to Kakao in 2015 and was later shut down.
+     SRC: Path also turned down a $100 M acquisition offer from Google in February 2011.
+     SRC: In 2011, Morin rejected a $100 million offer for the company from Google.
+
+### Friendster (2002-2015) causes=['competition', 'pivot-gone-wrong'] funding=12000000
+  OBIT: One of the first mass social networks, founded in 2002.
+     SRC: Friendster was a social networking service originally based in Mountain View, California, founded by Jonathan Abrams and launched in March 2002.
+     SRC: Friendster was one of the first of these sites to attain over 1 million members, although it was preceded by several other smaller social networking sites such as SixDegrees.com (1997) and Makeoutclub.com (1999).
+  OBIT: It turned down a $30 million buyout offer from Google in 2003 and was the top social network until around April 2004, when MySpace overtook it in page views.
+     SRC: Friendster was considered the top online social network service until around April 2004, when it was overtaken by MySpace in terms of page views, according to Nielsen//NetRatings.
+     SRC: Google offered $30 million to buy out Friendster in 2003, but the offer was turned down.
+  OBIT: After traffic in America declined, it repositioned as a social gaming site in 2011, with most traffic from Asia, and suspended services in 2015.
+     SRC: === Social gaming site === In June 2011, the company re-positioned itself as a social gaming site.
+     SRC: After the launching of Friendster as a social gaming platform in June 2011, the number of registered users reached over 115 million.
+
+### Houseparty (2016-2021) causes=['acquired-and-shut'] funding=52000000
+  OBIT: A group video chat app built by the Meerkat team that surged during COVID-19 lockdowns.
+     SRC: == Usage during COVID-19 pandemic == As many countries went into lockdown during the beginning of the COVID-19 pandemic in early 2020, the app experienced a large increase in popularity.
+     SRC: == History == In early 2015, Life On Air, Inc., a team headed by founder and CEO Ben Rubin, released the live streaming app Meerkat and raised $12 million in venture capital funding from Greylock Partners.
+  OBIT: Epic Games acquired it in 2019 and retired the app in 2021.
+     SRC: In 2019, the company was acquired by Epic Games.
+     SRC: === Epic Games acquisition === Co-founder Sistani was announced as the company's chief executive officer in March 2019 and led the acquisition of Houseparty by Epic Games later that year.
+
+### Ello (2014-2023) causes=['no-market-need', 'ran-out-of-cash'] funding=5500000
+  OBIT: An ad-free social network that launched in March 2014 with a manifesto setting it apart from Facebook, and drew attention that September when LGBTQ users left Facebook over its real-name policy.
+     SRC: Ello gained added attention in September 2014, when numerous members of the LGBTQ community left Facebook following the controversial enforcement of its real-name policy, thought to be intended to exclude drag queens in San Franci
+     SRC: Ello launched on March 19, 2014, complete with a manifesto that claimed to distinguish it from other social networks like Facebook.
+  OBIT: It later refocused on art and creative work and was shut down in July 2023.
+     SRC: It was shut down in July 2023.
+     SRC: == Features == Initially influenced by Facebook, Ello later switched to a Pinterest-like focus on art, photography, fashion and web culture.
+
+SAMPLE: theGlobe.com, Zilingo, Turntable.fm, Quibi, Wonga, Britishvolt, Bench, Mt. Gox, Gowalla, Wunderlist, Vine, Zume, Doppler Labs, Synapse, Fisker Automotive, Humane, Excite@Home, Boo.com, Pear Therapeutics, Essential, Path, Friendster, Houseparty, Ello

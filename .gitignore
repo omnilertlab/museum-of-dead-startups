@@ -1,0 +1,10 @@
+node_modules/
+site/dist/
+product/
+shots/
+guide/
+__pycache__/
+*.pyc
+.DS_Store
+research/exhibits_src.py
+research/digest.txt

@@ -1,0 +1,3957 @@
+{
+ "generated": "2026-12-27",
+ "count": 119,
+ "causes": {
+  "ran-out-of-cash": "Ran out of cash",
+  "unit-economics": "Broken unit economics",
+  "competition": "Outcompeted",
+  "no-market-need": "No market need",
+  "acquired-and-shut": "Acquired, then shut down",
+  "product-failure": "Product failure",
+  "premature-scaling": "Premature scaling",
+  "fraud": "Fraud & misconduct",
+  "market-crash": "Market crash",
+  "regulation": "Regulation & legal",
+  "pivot-gone-wrong": "Pivot gone wrong",
+  "founder-conflict": "Founder conflict"
+ },
+ "fx_note": "Non-USD amounts are converted at GBP 1.27 / EUR 1.08 per USD only to rank exhibits; the original currency is shown.",
+ "exhibits": [
+  {
+   "slug": "a123-systems",
+   "name": "A123 Systems",
+   "born": 2001,
+   "born_basis": "founded",
+   "died": 2012,
+   "sector": "Climate & Energy",
+   "country": "United States",
+   "causes": [
+    "ran-out-of-cash",
+    "product-failure"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "Product failure"
+   ],
+   "funding": {
+    "amount": 1000000000,
+    "currency": "USD",
+    "usd": 1000000000,
+    "quote": "A123 raised over $1B in private equity, public finance and government funding",
+    "label": "Over (2002–2011)",
+    "source": "https://en.wikipedia.org/wiki/A123_Systems"
+   },
+   "obituary": "A maker of lithium iron phosphate batteries that raised US$380 million when it went public on the NASDAQ in 2009. Demand for its batteries fell short of forecasts and it had to replace defective battery packs; it filed for bankruptcy in October 2012 and became part of China's Wanxiang Group.",
+   "lesson": "In manufacturing, one quality failure can cost more than a year of revenue.",
+   "sources": [
+    {
+     "title": "Wikipedia: A123 Systems",
+     "url": "https://en.wikipedia.org/wiki/A123_Systems",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390659325",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "airware",
+   "name": "Airware",
+   "born": 2011,
+   "born_basis": "founded",
+   "died": 2018,
+   "sector": "Enterprise & Dev Tools",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "pivot-gone-wrong"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Pivot gone wrong"
+   ],
+   "funding": {
+    "amount": 30000000,
+    "currency": "USD",
+    "usd": 30000000,
+    "quote": "In March 2016, the company announced a $30 million Series C round of financing",
+    "label": "Series C",
+    "source": "https://en.wikipedia.org/wiki/Airware"
+   },
+   "obituary": "A venture-funded startup that sold commercial drone systems and software to enterprises. It ceased operations on September 14, 2018, and its assets were acquired by Delair.",
+   "lesson": "Selling a horizontal platform to industries that want a solution is a long road. Pick a vertical early.",
+   "sources": [
+    {
+     "title": "Wikipedia: Airware",
+     "url": "https://en.wikipedia.org/wiki/Airware",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391262681",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "anki",
+   "name": "Anki",
+   "born": 2010,
+   "born_basis": "founded",
+   "died": 2019,
+   "sector": "Consumer Hardware",
+   "country": "United States",
+   "causes": [
+    "ran-out-of-cash",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "Broken unit economics"
+   ],
+   "funding": {
+    "amount": 55000000,
+    "currency": "USD",
+    "usd": 55000000,
+    "quote": "In September 2014, Anki announced that it has raised another $55 million in Series C venture funding led by JP Morgan.",
+    "label": "Series C",
+    "source": "https://en.wikipedia.org/wiki/Anki_(American_company)"
+   },
+   "obituary": "A consumer-robotics company behind Anki Drive and the Cozmo and Vector robots. It went bankrupt in April 2019 after losing a critical round of funding and shut down the following month.",
+   "lesson": "Hit toys are seasonal; robotics R&D is not. Match your cost base to your revenue cycle.",
+   "sources": [
+    {
+     "title": "Wikipedia: Anki (American company)",
+     "url": "https://en.wikipedia.org/wiki/Anki_(American_company)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1393338945",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "appharvest",
+   "name": "AppHarvest",
+   "born": 2017,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Food & Agriculture",
+   "country": "United States",
+   "causes": [
+    "unit-economics",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Ran out of cash"
+   ],
+   "funding": null,
+   "obituary": "An Appalachian hydroponics and vertical-farming company that went public through a SPAC merger in 2020. It filed for Chapter 11 bankruptcy on July 24, 2023, and its greenhouses were sold off.",
+   "lesson": "Capital-heavy agriculture needs yields that match the spreadsheet in year one.",
+   "sources": [
+    {
+     "title": "Wikipedia: AppHarvest",
+     "url": "https://en.wikipedia.org/wiki/AppHarvest",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390989638",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "argo-ai",
+   "name": "Argo AI",
+   "born": 2016,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "acquired-and-shut",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 3600000000,
+    "currency": "USD",
+    "usd": 3600000000,
+    "quote": "Argo raised over $3.6 billion.",
+    "label": "Over",
+    "source": "https://en.wikipedia.org/wiki/Argo_AI"
+   },
+   "obituary": "A Pittsburgh self-driving company backed mostly by Ford and Volkswagen and valued at $7 billion at its peak. After failing to secure further investment, Ford announced in October 2022 that it would be disbanded.",
+   "lesson": "If your only customers are your investors, their strategy change ends you.",
+   "sources": [
+    {
+     "title": "Wikipedia: Argo AI",
+     "url": "https://en.wikipedia.org/wiki/Argo_AI",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1392915519",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "arrival",
+   "name": "Arrival",
+   "born": 2015,
+   "born_basis": "founded",
+   "died": 2024,
+   "sector": "Mobility & EV",
+   "country": "United Kingdom",
+   "causes": [
+    "premature-scaling",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Premature scaling",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 118000000,
+    "currency": "USD",
+    "usd": 118000000,
+    "quote": "it raised another $118 million from the American fund manager BlackRock in February 2020",
+    "label": "Round (2020)",
+    "source": "https://en.wikipedia.org/wiki/Arrival_(company)"
+   },
+   "obituary": "A British electric-van and bus maker that planned low-cost 'microfactories' and listed on Nasdaq in 2021 through a SPAC merger. Production delays mounted; it was delisted in January 2024 and its UK business went into administration in February 2024.",
+   "lesson": "Reinventing both the product and the factory at once doubles the execution risk.",
+   "sources": [
+    {
+     "title": "Wikipedia: Arrival (company)",
+     "url": "https://en.wikipedia.org/wiki/Arrival_(company)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390949404",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "babylon-health",
+   "name": "Babylon Health",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Health & Bio",
+   "country": "United Kingdom",
+   "causes": [
+    "ran-out-of-cash",
+    "product-failure"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "Product failure"
+   ],
+   "funding": {
+    "amount": 550000000,
+    "currency": "USD",
+    "usd": 550000000,
+    "quote": "It raised $550 million.",
+    "label": "Round (2019)",
+    "source": "https://en.wikipedia.org/wiki/Babylon_Health"
+   },
+   "obituary": "A UK health-service provider that used artificial intelligence and virtual clinical operations and expanded to 17 countries. It went public on the NYSE through a SPAC merger in October 2021 at a $4.2 billion valuation. Its American branch filed for bankruptcy in August 2023 and the British branch called in administrators weeks later, after criticism over unfulfilled promises, governance and a lack of clinically verified outcomes.",
+   "lesson": "In healthcare, claims about AI need clinical evidence before they need marketing.",
+   "sources": [
+    {
+     "title": "Wikipedia: Babylon Health",
+     "url": "https://en.wikipedia.org/wiki/Babylon_Health",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390940823",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "beenz",
+   "name": "Beenz",
+   "born": null,
+   "born_basis": null,
+   "died": 2001,
+   "sector": "Fintech & Crypto",
+   "country": "United Kingdom",
+   "causes": [
+    "market-crash",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Market crash",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 100000000,
+    "currency": "USD",
+    "usd": 100000000,
+    "quote": "The Beenz management team raised almost $100 million from venture capitalists",
+    "label": "Almost",
+    "source": "https://en.wikipedia.org/wiki/Beenz.com"
+   },
+   "obituary": "An online currency that users earned for activities such as visiting websites and could spend with participating online merchants. After the dot-com bubble burst it could not go public, further funding did not materialise, and it was sold to Carlson Marketing Group in 2001.",
+   "lesson": "Loyalty points need a place to spend them. Build the merchant side first.",
+   "sources": [
+    {
+     "title": "Wikipedia: Beenz.com",
+     "url": "https://en.wikipedia.org/wiki/Beenz.com",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390612232",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "bench",
+   "name": "Bench",
+   "born": 2012,
+   "born_basis": "founded",
+   "died": 2024,
+   "sector": "Fintech & Crypto",
+   "country": "Canada",
+   "causes": [
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 100000000,
+    "currency": "USD",
+    "usd": 100000000,
+    "quote": "had raised over $100 million in venture funding",
+    "label": "Over",
+    "source": "https://en.wikipedia.org/wiki/Bench_Accounting"
+   },
+   "obituary": "A Vancouver bookkeeping service combining software with in-house bookkeepers for small businesses. In December 2024 it shut down abruptly without advance notice to employees, telling customers the platform would be immediately inaccessible; it was later acquired and resumed operations.",
+   "lesson": "If customers' financial records depend on you, a shutdown plan is part of your duty to them.",
+   "sources": [
+    {
+     "title": "Wikipedia: Bench Accounting",
+     "url": "https://en.wikipedia.org/wiki/Bench_Accounting",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390936574",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "better-place",
+   "name": "Better Place",
+   "born": 2007,
+   "born_basis": "founded",
+   "died": 2013,
+   "sector": "Climate & Energy",
+   "country": "Israel",
+   "causes": [
+    "unit-economics",
+    "premature-scaling"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Premature scaling"
+   ],
+   "funding": {
+    "amount": 850000000,
+    "currency": "USD",
+    "usd": 850000000,
+    "quote": "after spending about US$850 million in private capital",
+    "label": "Private capital spent",
+    "source": "https://en.wikipedia.org/wiki/Better_Place_(company)"
+   },
+   "obituary": "A battery-swapping and EV-charging network founded by Shai Agassi, with operations mainly in Israel and Denmark. It went bankrupt in 2013 after about 1,000 cars were deployed in Israel and 400 in Denmark.",
+   "lesson": "Infrastructure-first plans need adoption to arrive on schedule. Build the smallest network that proves demand.",
+   "sources": [
+    {
+     "title": "Wikipedia: Better Place (company)",
+     "url": "https://en.wikipedia.org/wiki/Better_Place_(company)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391098789",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "bird",
+   "name": "Bird",
+   "born": 2017,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "unit-economics",
+    "premature-scaling"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Premature scaling"
+   ],
+   "funding": {
+    "amount": 300000000,
+    "currency": "USD",
+    "usd": 300000000,
+    "quote": "In June 2018, Bird raised an additional $300 million, valuing the company at $2 billion.",
+    "label": "One round (2018)",
+    "source": "https://en.wikipedia.org/wiki/Bird_Global"
+   },
+   "obituary": "An electric-scooter rental company that spread to over 350 cities. After going public, it was delisted from the NYSE and, in April 2024, was acquired by Third Lane Mobility to avoid bankruptcy.",
+   "lesson": "Assets that wear out in months make poor rental economics. Measure vehicle lifetime early.",
+   "sources": [
+    {
+     "title": "Wikipedia: Bird Global",
+     "url": "https://en.wikipedia.org/wiki/Bird_Global",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390963049",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "blockfi",
+   "name": "BlockFi",
+   "born": 2017,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "Fintech & Crypto",
+   "country": "United States",
+   "causes": [
+    "market-crash",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Market crash",
+    "Ran out of cash"
+   ],
+   "funding": null,
+   "obituary": "A crypto lender once valued at $3 billion. After FTX's bankruptcy in November 2022, BlockFi halted withdrawals, disclosed significant exposure to FTX and filed for bankruptcy.",
+   "lesson": "Counterparty concentration can turn someone else's collapse into yours.",
+   "sources": [
+    {
+     "title": "Wikipedia: BlockFi",
+     "url": "https://en.wikipedia.org/wiki/BlockFi",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390991350",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "boo-com",
+   "name": "Boo.com",
+   "born": 1998,
+   "born_basis": "founded",
+   "died": 2000,
+   "sector": "E-commerce & Retail",
+   "country": "United Kingdom",
+   "causes": [
+    "premature-scaling",
+    "product-failure"
+   ],
+   "cause_labels": [
+    "Premature scaling",
+    "Product failure"
+   ],
+   "funding": {
+    "amount": 135000000,
+    "currency": "USD",
+    "usd": 135000000,
+    "quote": "The company spent $135 million of venture capital in just 18 months",
+    "label": "Venture capital spent",
+    "source": "https://en.wikipedia.org/wiki/Boo.com"
+   },
+   "obituary": "A London fashion e-commerce site that launched in autumn 1999 after several publicised delays, with technology for viewing products on 3D models. It spent $135 million of venture capital in 18 months and was placed into receivership in May 2000.",
+   "lesson": "Launching everywhere with a product too heavy for customers' connections is two mistakes at once.",
+   "sources": [
+    {
+     "title": "Wikipedia: Boo.com",
+     "url": "https://en.wikipedia.org/wiki/Boo.com",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390433291",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "bowery-farming",
+   "name": "Bowery Farming",
+   "born": 2015,
+   "born_basis": "founded",
+   "died": 2024,
+   "sector": "Food & Agriculture",
+   "country": "United States",
+   "causes": [
+    "ran-out-of-cash",
+    "market-crash"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "Market crash"
+   ],
+   "funding": {
+    "amount": 472000000,
+    "currency": "USD",
+    "usd": 472000000,
+    "quote": "The company raised a total of $472 million",
+    "label": "Total",
+    "source": "https://en.wikipedia.org/wiki/Bowery_Farming"
+   },
+   "obituary": "The largest vertical-farming operation in the United States, supplying retailers including Whole Foods and Walmart. After layoffs and delayed openings to slow its cash burn, it failed to secure financing or a buyer, and it ceased operations in November 2024.",
+   "lesson": "Growing lettuce indoors competes with sunlight, which is free. Check the cost curve, not the story.",
+   "sources": [
+    {
+     "title": "Wikipedia: Bowery Farming",
+     "url": "https://en.wikipedia.org/wiki/Bowery_Farming",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390984994",
+     "kind": "wikipedia"
+    },
+    {
+     "title": "PitchBook: Bowery, once valued at $2.3B, shuts down (1 Nov 2024)",
+     "url": "https://pitchbook.com/news/articles/bowery-indoor-farming-agtech-company-ceases-operations",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "slug": "brandless",
+   "name": "Brandless",
+   "born": 2017,
+   "born_basis": "launched",
+   "died": 2020,
+   "sector": "E-commerce & Retail",
+   "country": "United States",
+   "causes": [
+    "unit-economics",
+    "premature-scaling"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Premature scaling"
+   ],
+   "funding": {
+    "amount": 240000000,
+    "currency": "USD",
+    "usd": 240000000,
+    "quote": "In May 2019, Brandless raised $240 million as a part of its series C funding round.",
+    "label": "Series C",
+    "source": "https://en.wikipedia.org/wiki/Brandless"
+   },
+   "obituary": "A direct-to-consumer store selling its own-label basics at flat prices. It confirmed on February 10, 2020 that it would cease operations; the brand was later bought and relaunched.",
+   "lesson": "A low price point needs a cost structure even lower. Flat pricing caps your margin.",
+   "sources": [
+    {
+     "title": "Wikipedia: Brandless",
+     "url": "https://en.wikipedia.org/wiki/Brandless",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390959307",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "britishvolt",
+   "name": "Britishvolt",
+   "born": 2019,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Climate & Energy",
+   "country": "United Kingdom",
+   "causes": [
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 100000000,
+    "currency": "GBP",
+    "usd": 127000000,
+    "quote": "committed to investing £100M in the Britishvolt project",
+    "label": "Government commitment",
+    "source": "https://en.wikipedia.org/wiki/Britishvolt"
+   },
+   "obituary": "A UK battery startup that began building a gigafactory in Blyth in 2021. Construction halted in August 2022 due to funding difficulties, and it went into administration on January 17, 2023.",
+   "lesson": "A gigafactory plan needs a signed customer before the steel goes up.",
+   "sources": [
+    {
+     "title": "Wikipedia: Britishvolt",
+     "url": "https://en.wikipedia.org/wiki/Britishvolt",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390990442",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "builder-ai",
+   "name": "Builder.ai",
+   "born": 2016,
+   "born_basis": "founded",
+   "died": 2025,
+   "sector": "Enterprise & Dev Tools",
+   "country": "United Kingdom",
+   "causes": [
+    "fraud",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 230000000,
+    "currency": "USD",
+    "usd": 230000000,
+    "quote": "In 2023, the company received $230 million in a funding round by investors, including Microsoft",
+    "label": "One round (2023)",
+    "source": "https://en.wikipedia.org/wiki/Builder.ai"
+   },
+   "obituary": "An app-development company that claimed to use AI to massively speed up building apps. After years of allegations that it exaggerated its AI and relied on outsourced human contractors, and that it misreported its financials, it entered insolvency proceedings in 2025 after creditors seized $50 million.",
+   "lesson": "'AI-powered' is a claim that will be checked. Overstating automation is a liability, not a moat.",
+   "sources": [
+    {
+     "title": "Wikipedia: Builder.ai",
+     "url": "https://en.wikipedia.org/wiki/Builder.ai",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1392679726",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "bulb",
+   "name": "Bulb",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "Climate & Energy",
+   "country": "United Kingdom",
+   "causes": [
+    "market-crash",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "Market crash",
+    "Broken unit economics"
+   ],
+   "funding": {
+    "amount": 60000000,
+    "currency": "GBP",
+    "usd": 76200000,
+    "quote": "In August 2018 a further £60 million funding was secured",
+    "label": "Round (2018)",
+    "source": "https://en.wikipedia.org/wiki/Bulb_Energy"
+   },
+   "obituary": "A UK energy supplier that claimed renewable or offset sources and grew to about 5–6% of the UK market while running at a loss. Rising natural gas prices in 2021 caused financial problems; Ofgem placed it into special administration in November 2021, and Octopus Energy acquired it in 2022.",
+   "lesson": "Selling a commodity below cost without hedging is betting the company on prices.",
+   "sources": [
+    {
+     "title": "Wikipedia: Bulb Energy",
+     "url": "https://en.wikipedia.org/wiki/Bulb_Energy",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390968147",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "calxeda",
+   "name": "Calxeda",
+   "born": 2008,
+   "born_basis": "founded",
+   "died": 2013,
+   "sector": "Enterprise & Dev Tools",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Ran out of cash"
+   ],
+   "funding": null,
+   "obituary": "A company building ARM-based servers to beat Intel and AMD on energy use. In December 2013 it was reported to be shutting down after running out of venture funding.",
+   "lesson": "Being early to the right idea (ARM in the data centre) still loses if the ecosystem is not ready.",
+   "sources": [
+    {
+     "title": "Wikipedia: Calxeda",
+     "url": "https://en.wikipedia.org/wiki/Calxeda",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390882177",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "canoo",
+   "name": "Canoo",
+   "born": 2017,
+   "born_basis": "founded",
+   "died": 2025,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "ran-out-of-cash",
+    "product-failure"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "Product failure"
+   ],
+   "funding": null,
+   "obituary": "An EV maker whose first prototype, later called the Canoo Lifestyle Vehicle, was shown in 2019 and which went public through a SPAC merger. In 2023 it reported $886,000 in revenue after delivering 22 vehicles, and it filed for Chapter 7 bankruptcy on January 17, 2025.",
+   "lesson": "A design that wins awards still needs a factory that runs.",
+   "sources": [
+    {
+     "title": "Wikipedia: Canoo",
+     "url": "https://en.wikipedia.org/wiki/Canoo",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390979638",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "celsius-network",
+   "name": "Celsius Network",
+   "born": 2017,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "Fintech & Crypto",
+   "country": "United States",
+   "causes": [
+    "fraud",
+    "market-crash"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct",
+    "Market crash"
+   ],
+   "funding": {
+    "amount": 400000000,
+    "currency": "USD",
+    "usd": 400000000,
+    "quote": "In October 2021, Celsius raised $400 million in new equity from investors.",
+    "label": "One round (2021)",
+    "source": "https://en.wikipedia.org/wiki/Celsius_Network"
+   },
+   "obituary": "A crypto lender that paid users yield on deposits and had almost $12 billion in assets under management by May 2022. It froze withdrawals in June 2022 and went bankrupt; former CEO Alex Mashinsky pleaded guilty to two counts of fraud in December 2024.",
+   "lesson": "Promised yields must come from somewhere real. If you cannot explain the source, it is risk.",
+   "sources": [
+    {
+     "title": "Wikipedia: Celsius Network",
+     "url": "https://en.wikipedia.org/wiki/Celsius_Network",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390987225",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "clinkle",
+   "name": "Clinkle",
+   "born": 2011,
+   "born_basis": "founded",
+   "died": 2016,
+   "sector": "Fintech & Crypto",
+   "country": "United States",
+   "causes": [
+    "product-failure",
+    "pivot-gone-wrong"
+   ],
+   "cause_labels": [
+    "Product failure",
+    "Pivot gone wrong"
+   ],
+   "funding": {
+    "amount": 25000000,
+    "currency": "USD",
+    "usd": 25000000,
+    "quote": "The company's $25 million seed round in June 2013 was the largest in Silicon Valley history.",
+    "label": "Seed round",
+    "source": "https://en.wikipedia.org/wiki/Clinkle"
+   },
+   "obituary": "A mobile-payments startup whose $25 million seed round was the largest in Silicon Valley history. It abandoned its ultrasonic payment technology, pivoted to a prepaid debit card and shut down in 2016 without delivering a viable product.",
+   "lesson": "Raising on a demo you cannot ship leaves you with expectations and no product.",
+   "sources": [
+    {
+     "title": "Wikipedia: Clinkle",
+     "url": "https://en.wikipedia.org/wiki/Clinkle",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390914327",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "coda-automotive",
+   "name": "Coda Automotive",
+   "born": 2009,
+   "born_basis": "founded",
+   "died": 2013,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Broken unit economics"
+   ],
+   "funding": {
+    "amount": 200000000,
+    "currency": "USD",
+    "usd": 200000000,
+    "quote": "bringing the company's total invested capital to more than US$200 million",
+    "label": "Total (more than)",
+    "source": "https://en.wikipedia.org/wiki/Coda_Automotive"
+   },
+   "obituary": "A Los Angeles electric-car and battery company whose only car was the Coda sedan. After low initial sales it cut 15% of its workforce, and by May 2013 it was seeking bankruptcy protection.",
+   "lesson": "Customers compare your price with the whole market, not with your costs.",
+   "sources": [
+    {
+     "title": "Wikipedia: Coda Automotive",
+     "url": "https://en.wikipedia.org/wiki/Coda_Automotive",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390789137",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "color",
+   "name": "Color",
+   "born": 2011,
+   "born_basis": "launched",
+   "died": 2012,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "product-failure"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Product failure"
+   ],
+   "funding": {
+    "amount": 41000000,
+    "currency": "USD",
+    "usd": 41000000,
+    "quote": "co-founders Bill Nguyen and Peter Pham received $41 million in funding",
+    "label": "Total before launch",
+    "source": "https://en.wikipedia.org/wiki/Color_Labs"
+   },
+   "obituary": "A photo-sharing app that grouped pictures by proximity, famous for raising $41 million before it launched in March 2011. Users found it confusing, and it stopped selling the app at the end of 2012.",
+   "lesson": "A huge pre-launch round raises expectations faster than a product can meet them.",
+   "sources": [
+    {
+     "title": "Wikipedia: Color Labs",
+     "url": "https://en.wikipedia.org/wiki/Color_Labs",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390901036",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "convoy",
+   "name": "Convoy",
+   "born": 2015,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Marketplaces & Logistics",
+   "country": "United States",
+   "causes": [
+    "market-crash",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Market crash",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 400000000,
+    "currency": "USD",
+    "usd": 400000000,
+    "quote": "In 2019, Convoy raised $400 million",
+    "label": "One round (2019)",
+    "source": "https://en.wikipedia.org/wiki/Convoy_(company)"
+   },
+   "obituary": "A Seattle digital freight brokerage. Its CEO blamed a freight recession and a contraction in the capital markets, which also derailed talks with a likely acquirer; it shut down in late 2023, laying off 533 employees, and Flexport acquired its assets.",
+   "lesson": "Brokerage margins compress in downturns. Keep enough runway for the bottom of the cycle.",
+   "sources": [
+    {
+     "title": "Wikipedia: Convoy (company)",
+     "url": "https://en.wikipedia.org/wiki/Convoy_(company)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390955986",
+     "kind": "wikipedia"
+    },
+    {
+     "title": "Trucking Dive: Convoy closes, unable to find buyer (19 Oct 2023)",
+     "url": "https://www.truckingdive.com/news/digital-brokerage-convoy-shuttering-operations/697246",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "slug": "cruise",
+   "name": "Cruise",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2024,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "regulation",
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "Regulation & legal",
+    "Acquired, then shut down"
+   ],
+   "funding": {
+    "amount": 1150000000,
+    "currency": "USD",
+    "usd": 1150000000,
+    "quote": "Cruise raised an additional $1.15 billion in new equity in May 2019",
+    "label": "One raise (2019)",
+    "source": "https://en.wikipedia.org/wiki/Cruise_(autonomous_vehicle)"
+   },
+   "obituary": "A San Francisco robotaxi company acquired by General Motors in 2016. After an October 2023 incident in which a Cruise car struck and dragged a pedestrian, California suspended its driverless permits; in December 2024 GM stopped funding Cruise.",
+   "lesson": "In safety-critical products, transparency with regulators after an incident is existential.",
+   "sources": [
+    {
+     "title": "Wikipedia: Cruise (autonomous vehicle)",
+     "url": "https://en.wikipedia.org/wiki/Cruise_(autonomous_vehicle)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391584438",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "cuil",
+   "name": "Cuil",
+   "born": 2008,
+   "born_basis": "founded",
+   "died": 2010,
+   "sector": "Enterprise & Dev Tools",
+   "country": "United States",
+   "causes": [
+    "product-failure",
+    "competition"
+   ],
+   "cause_labels": [
+    "Product failure",
+    "Outcompeted"
+   ],
+   "funding": null,
+   "obituary": "A search engine built largely by former Google employees that launched in July 2008 with an index it said was larger than any other. Press coverage was widely critical of slow responses and irrelevant results, and its servers were shut down on September 17, 2010.",
+   "lesson": "Launch claims set the bar. A hyped launch with a weak product converts curiosity into ridicule.",
+   "sources": [
+    {
+     "title": "Wikipedia: Cuil",
+     "url": "https://en.wikipedia.org/wiki/Cuil",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1392543075",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "daqri",
+   "name": "DAQRI",
+   "born": 2010,
+   "born_basis": "founded",
+   "died": 2019,
+   "sector": "Consumer Hardware",
+   "country": "United States",
+   "causes": [
+    "ran-out-of-cash",
+    "no-market-need"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "No market need"
+   ],
+   "funding": {
+    "amount": 275000000,
+    "currency": "USD",
+    "usd": 275000000,
+    "quote": "As of July 2017, total Daqri financing was reported at $275 million",
+    "label": "Total (as of 2017)",
+    "source": "https://en.wikipedia.org/wiki/Daqri"
+   },
+   "obituary": "An augmented-reality company that sold smart helmets and smart glasses to industrial customers. It was reported to have gone out of business in September 2019.",
+   "lesson": "Enterprise pilots are not deployments. Count paid rollouts, not proofs of concept.",
+   "sources": [
+    {
+     "title": "Wikipedia: Daqri",
+     "url": "https://en.wikipedia.org/wiki/Daqri",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1384320715",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "doppler-labs",
+   "name": "Doppler Labs",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2017,
+   "sector": "Consumer Hardware",
+   "country": "United States",
+   "causes": [
+    "ran-out-of-cash",
+    "competition"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "Outcompeted"
+   ],
+   "funding": {
+    "amount": 50000000,
+    "currency": "USD",
+    "usd": 50000000,
+    "quote": "bringing the company's total funding to over $50 million",
+    "label": "Total (over), as of 2015",
+    "source": "https://en.wikipedia.org/wiki/Doppler_Labs"
+   },
+   "obituary": "An audio-tech company that made the Here One wireless smart earbuds. It shut down in 2017, citing problems raising Series C funding, after Apple had removed the headphone jack and launched AirPods.",
+   "lesson": "When the market's biggest player ships your category, your differentiation must be obvious in one sentence.",
+   "sources": [
+    {
+     "title": "Wikipedia: Doppler Labs",
+     "url": "https://en.wikipedia.org/wiki/Doppler_Labs",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391266548",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "ello",
+   "name": "Ello",
+   "born": 2014,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 5500000,
+    "currency": "USD",
+    "usd": 5500000,
+    "quote": "In October 2014, Ello reorganized itself as a benefit corporation and raised a further $5.5 million in venture capital.",
+    "label": "Round (Oct 2014)",
+    "source": "https://en.wikipedia.org/wiki/Ello_(social_network)"
+   },
+   "obituary": "An ad-free social network that launched in March 2014 with a manifesto setting it apart from Facebook, and drew attention that September when LGBTQ users left Facebook over its real-name policy. It later refocused on art and creative work and was shut down in July 2023.",
+   "lesson": "A manifesto can win a news cycle; a business model has to win the next ten years.",
+   "sources": [
+    {
+     "title": "Wikipedia: Ello (social network)",
+     "url": "https://en.wikipedia.org/wiki/Ello_(social_network)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1384323661",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "essential",
+   "name": "Essential",
+   "born": 2015,
+   "born_basis": "founded",
+   "died": 2020,
+   "sector": "Consumer Hardware",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "no-market-need"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "No market need"
+   ],
+   "funding": null,
+   "obituary": "A smartphone company founded by Android co-founder Andy Rubin. Its Essential Phone was sold only in the United States and Canada. The company closed on February 12, 2020, saying there was 'no clear path' to deliver its next handset to customers.",
+   "lesson": "A great founder brand does not overcome carrier and retail distribution in phones.",
+   "sources": [
+    {
+     "title": "Wikipedia: Essential Products",
+     "url": "https://en.wikipedia.org/wiki/Essential_Products",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390954530",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "etoys-com",
+   "name": "eToys.com",
+   "born": 1997,
+   "born_basis": "founded",
+   "died": 2001,
+   "sector": "E-commerce & Retail",
+   "country": "United States",
+   "causes": [
+    "unit-economics",
+    "market-crash"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Market crash"
+   ],
+   "funding": null,
+   "obituary": "An online toy retailer whose 1999 IPO made it an emblem of the dot-com bubble. It went bankrupt in 2001, and KB Toys bought most of its remaining assets for about $5 million.",
+   "lesson": "Seasonal businesses need cash buffers. One weak holiday can end you.",
+   "sources": [
+    {
+     "title": "Wikipedia: EToys.com",
+     "url": "https://en.wikipedia.org/wiki/EToys.com",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1368141785",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "excite-home",
+   "name": "Excite@Home",
+   "born": 1996,
+   "born_basis": "founded",
+   "died": 2002,
+   "sector": "Enterprise & Dev Tools",
+   "country": "United States",
+   "causes": [
+    "market-crash",
+    "founder-conflict"
+   ],
+   "cause_labels": [
+    "Market crash",
+    "Founder conflict"
+   ],
+   "funding": {
+    "amount": 100000000,
+    "currency": "USD",
+    "usd": 100000000,
+    "quote": "Excite@Home announced that it had raised $100 million in fresh financing",
+    "label": "Late financing (2001)",
+    "source": "https://en.wikipedia.org/wiki/@Home_Network"
+   },
+   "obituary": "A high-speed cable-internet provider that acquired the web portal Excite in 1999 in a $6.7 billion merger. It served 4.1 million subscribers at its peak but filed for bankruptcy in 2001.",
+   "lesson": "A merger of a utility and a media company combines two cultures and two burn rates.",
+   "sources": [
+    {
+     "title": "Wikipedia: @Home Network",
+     "url": "https://en.wikipedia.org/wiki/@Home_Network",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1393313588",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "fab-com",
+   "name": "Fab.com",
+   "born": 2010,
+   "born_basis": "founded",
+   "died": 2015,
+   "sector": "E-commerce & Retail",
+   "country": "United States",
+   "causes": [
+    "premature-scaling"
+   ],
+   "cause_labels": [
+    "Premature scaling"
+   ],
+   "funding": {
+    "amount": 105000000,
+    "currency": "USD",
+    "usd": 105000000,
+    "quote": "Fab's largest round of funding, $105 million, occurred shortly after its 1-year anniversary in July 2012.",
+    "label": "Largest single round",
+    "source": "https://en.wikipedia.org/wiki/Fab_(website)"
+   },
+   "obituary": "A design-focused flash-sale site that grew from 175,000 members in June 2011 to over 10 million by December 2012 and was once estimated to be worth over $1 billion. It bought the German flash-sale site Casacanda in 2012, laid off staff in 2013, and its assets were sold to PCH International in March 2015.",
+   "lesson": "Member growth is not a business. Prove repeat purchases before buying growth abroad.",
+   "sources": [
+    {
+     "title": "Wikipedia: Fab (website)",
+     "url": "https://en.wikipedia.org/wiki/Fab_(website)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1393240247",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "fast",
+   "name": "Fast",
+   "born": 2019,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "Fintech & Crypto",
+   "country": "United States",
+   "causes": [
+    "unit-economics",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 124000000,
+    "currency": "USD",
+    "usd": 124000000,
+    "quote": "The investment brings Fast's total funding to $124 million",
+    "label": "Total",
+    "source": "https://www.prnewswire.com/news-releases/fast-announces-102-million-in-series-b-funding-fueling-rapid-adoption-of-one-click-checkout-across-the-internet-301215036.html"
+   },
+   "obituary": "A San Francisco one-click checkout startup founded by Domm Holland and Allison Barr Allen and backed by Stripe. It grew to nearly 400 employees, but reports said 2021 revenue was about $600,000 while it burned about $10 million a month; it shut down in April 2022.",
+   "lesson": "Hiring ahead of revenue is a bet that revenue will catch up. Track burn multiple monthly.",
+   "sources": [
+    {
+     "title": "PR Newswire: Fast announces $102M Series B (26 Jan 2021)",
+     "url": "https://www.prnewswire.com/news-releases/fast-announces-102-million-in-series-b-funding-fueling-rapid-adoption-of-one-click-checkout-across-the-internet-301215036.html",
+     "kind": "press"
+    },
+    {
+     "title": "Payments Dive: Checkout startup Fast seeks buyer (5 Apr 2022)",
+     "url": "https://www.paymentsdive.com/news/checkout-startup-fast-seeks-buyer-report/621450/",
+     "kind": "press"
+    },
+    {
+     "title": "NPR: Fast, the checkout startup, shuts down (5 Apr 2022)",
+     "url": "https://www.npr.org/2022/04/05/1091077398/checkout-startup-fast-is-shutting-down-after-burning-through-investors-money",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "slug": "fisker-automotive",
+   "name": "Fisker Automotive",
+   "born": 2007,
+   "born_basis": "founded",
+   "died": 2013,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "product-failure",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Product failure",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 1000000000,
+    "currency": "USD",
+    "usd": 1000000000,
+    "quote": "The company raised over $1 billion from private investors",
+    "label": "Over (private)",
+    "source": "https://en.wikipedia.org/wiki/Fisker_Automotive"
+   },
+   "obituary": "Maker of the Fisker Karma plug-in hybrid. It missed production targets, lost its battery supplier when A123 went bankrupt, and filed for bankruptcy in 2013; the government took a $139 million loss on its loan.",
+   "lesson": "A single-source supplier is a single point of failure.",
+   "sources": [
+    {
+     "title": "Wikipedia: Fisker Automotive",
+     "url": "https://en.wikipedia.org/wiki/Fisker_Automotive",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390692548",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "fisker-inc",
+   "name": "Fisker Inc.",
+   "born": 2016,
+   "born_basis": "founded",
+   "died": 2024,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "product-failure",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Product failure",
+    "Ran out of cash"
+   ],
+   "funding": null,
+   "obituary": "Henrik Fisker's second car company, which went public via a SPAC in 2020 and launched the Ocean SUV. After a 2023 net loss of over $463 million and quality problems, it filed for bankruptcy in 2024.",
+   "lesson": "Going public early does not shorten the road to reliable manufacturing.",
+   "sources": [
+    {
+     "title": "Wikipedia: Fisker Inc.",
+     "url": "https://en.wikipedia.org/wiki/Fisker_Inc.",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390948813",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "flooz",
+   "name": "Flooz",
+   "born": 1999,
+   "born_basis": "launched",
+   "died": 2001,
+   "sector": "Fintech & Crypto",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "fraud"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Fraud & misconduct"
+   ],
+   "funding": null,
+   "obituary": "An internet currency promoted by Whoopi Goldberg ads. It reportedly exhausted $35–50 million of venture capital, and the FBI notified it in 2001 that a crime ring had used Flooz in a money-laundering scheme.",
+   "lesson": "A new currency needs a reason to exist that existing payments do not meet.",
+   "sources": [
+    {
+     "title": "Wikipedia: Flooz.com",
+     "url": "https://en.wikipedia.org/wiki/Flooz.com",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390620413",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "frank",
+   "name": "Frank",
+   "born": 2016,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "Fintech & Crypto",
+   "country": "United States",
+   "causes": [
+    "fraud",
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct",
+    "Acquired, then shut down"
+   ],
+   "funding": {
+    "amount": 10000000,
+    "currency": "USD",
+    "usd": 10000000,
+    "quote": "In January 2018, Frank raised $10 million in a round led by Marc Rowan",
+    "label": "Round (2018)",
+    "source": "https://en.wikipedia.org/wiki/Frank_(company)"
+   },
+   "obituary": "A website that helped students fill in federal student-aid (FAFSA) forms, bought by JPMorgan Chase for $175 million in 2021. JPMorgan later alleged that founder Charlie Javice inflated user numbers; she and a colleague were found guilty on all counts in March 2025.",
+   "lesson": "Acquirers verify. Faking the metric a buyer is paying for turns an exit into a prosecution.",
+   "sources": [
+    {
+     "title": "Wikipedia: Frank (company)",
+     "url": "https://en.wikipedia.org/wiki/Frank_(company)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390994808",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "friendster",
+   "name": "Friendster",
+   "born": 2002,
+   "born_basis": "founded",
+   "died": 2015,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "pivot-gone-wrong"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Pivot gone wrong"
+   ],
+   "funding": {
+    "amount": 12000000,
+    "currency": "USD",
+    "usd": 12000000,
+    "quote": "The company was founded in 2002 with a $12 million investment by Kleiner Perkins Caufield & Byers, Benchmark Capital, and private investors.",
+    "label": "Founding investment",
+    "source": "https://en.wikipedia.org/wiki/Friendster"
+   },
+   "obituary": "One of the first mass social networks, founded in 2002. It turned down a $30 million buyout offer from Google in 2003 and was the top social network until around April 2004, when MySpace overtook it in page views. After traffic in America declined, it repositioned as a social gaming site in 2011, with most traffic from Asia, and suspended services in 2015.",
+   "lesson": "Early leadership in a network business is temporary unless users keep a reason to come back.",
+   "sources": [
+    {
+     "title": "Wikipedia: Friendster",
+     "url": "https://en.wikipedia.org/wiki/Friendster",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1392446071",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "ftx",
+   "name": "FTX",
+   "born": 2019,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "Fintech & Crypto",
+   "country": "Bahamas",
+   "causes": [
+    "fraud"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct"
+   ],
+   "funding": {
+    "amount": 900000000,
+    "currency": "USD",
+    "usd": 900000000,
+    "quote": "In July 2021, the venture raised $900 million at an $18 billion valuation from over 60 investors",
+    "label": "One round (2021)",
+    "source": "https://en.wikipedia.org/wiki/FTX"
+   },
+   "obituary": "A crypto exchange founded by Sam Bankman-Fried and Gary Wang that was valued at $32 billion and collapsed in November 2022. Bankman-Fried was charged with fraud in December 2022; he was found guilty after a one-month trial and, in March 2024, sentenced to 25 years in prison.",
+   "lesson": "Customer funds and house money must never mix. Governance is not optional at any valuation.",
+   "sources": [
+    {
+     "title": "Wikipedia: FTX",
+     "url": "https://en.wikipedia.org/wiki/FTX",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390985718",
+     "kind": "wikipedia"
+    },
+    {
+     "title": "U.S. Department of Justice: Samuel Bankman-Fried Sentenced to 25 Years (28 Mar 2024)",
+     "url": "https://www.justice.gov/archives/opa/pr/samuel-bankman-fried-sentenced-25-years-his-orchestration-multiple-fraudulent-schemes",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "slug": "fyre-festival",
+   "name": "Fyre Festival",
+   "born": null,
+   "born_basis": null,
+   "died": 2017,
+   "sector": "Media & Streaming",
+   "country": "United States",
+   "causes": [
+    "fraud"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct"
+   ],
+   "funding": null,
+   "obituary": "A luxury music festival in the Bahamas, promoted by Instagram influencers to market the Fyre talent-booking app. It collapsed on arrival in April 2017; organiser Billy McFarland pleaded guilty to wire fraud in 2018 and was sentenced to six years.",
+   "lesson": "Marketing that outruns operations is a promise you cannot keep. Logistics are the product.",
+   "sources": [
+    {
+     "title": "Wikipedia: Fyre Festival",
+     "url": "https://en.wikipedia.org/wiki/Fyre_Festival",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1392526290",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "gawker-media",
+   "name": "Gawker Media",
+   "born": 2002,
+   "born_basis": "founded",
+   "died": 2016,
+   "sector": "Media & Streaming",
+   "country": "United States",
+   "causes": [
+    "regulation"
+   ],
+   "cause_labels": [
+    "Regulation & legal"
+   ],
+   "funding": null,
+   "obituary": "A blog network founded by Nick Denton whose sites included Gizmodo, Deadspin and Lifehacker. A privacy lawsuit brought by Hulk Hogan (financed by Peter Thiel) ended in a large judgment, and the company filed for bankruptcy in 2016; its sites were sold.",
+   "lesson": "Concentrated legal risk can be existential. One case can outweigh years of revenue.",
+   "sources": [
+    {
+     "title": "Wikipedia: Gawker Media",
+     "url": "https://en.wikipedia.org/wiki/Gawker_Media",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391267915",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "google-stadia",
+   "name": "Google Stadia",
+   "born": 2018,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Media & Streaming",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Acquired, then shut down"
+   ],
+   "funding": null,
+   "obituary": "Google's cloud gaming service, launched publicly in November 2019. Google shut its in-house studios in 2021 and took the service offline permanently on January 18, 2023.",
+   "lesson": "Platform plays need a content reason to switch. Technology alone does not move gamers.",
+   "sources": [
+    {
+     "title": "Wikipedia: Google Stadia",
+     "url": "https://en.wikipedia.org/wiki/Google_Stadia",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1384327273",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "google-wave",
+   "name": "Google Wave",
+   "born": 2009,
+   "born_basis": "founded",
+   "died": 2010,
+   "sector": "Enterprise & Dev Tools",
+   "country": "United States",
+   "causes": [
+    "no-market-need"
+   ],
+   "cause_labels": [
+    "No market need"
+   ],
+   "funding": null,
+   "obituary": "A real-time collaboration platform designed to merge email, instant messaging, wikis and social networking. Google announced in August 2010 that it was suspending stand-alone development and handed the project to the Apache Software Foundation.",
+   "lesson": "If you need a video to explain what it is, users will not figure out why they need it.",
+   "sources": [
+    {
+     "title": "Wikipedia: Google Wave",
+     "url": "https://en.wikipedia.org/wiki/Google_Wave",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1388561185",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "google-plus",
+   "name": "Google+",
+   "born": 2011,
+   "born_basis": "founded",
+   "died": 2019,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "competition"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Outcompeted"
+   ],
+   "funding": null,
+   "obituary": "Google's fourth attempt at a social network, launched in June 2011 and tied into Gmail, YouTube and other Google products. Low user engagement and a software flaw that could expose users' personal data led Google to shut the consumer service in 2019.",
+   "lesson": "Distribution can force sign-ups but not engagement. Counting accounts you created by bundling hides whether anyone chose you.",
+   "sources": [
+    {
+     "title": "Wikipedia: Google+",
+     "url": "https://en.wikipedia.org/wiki/Google%2B",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390076275",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "govworks",
+   "name": "govWorks",
+   "born": 1998,
+   "born_basis": "founded",
+   "died": 2001,
+   "sector": "Enterprise & Dev Tools",
+   "country": "United States",
+   "causes": [
+    "founder-conflict",
+    "market-crash"
+   ],
+   "cause_labels": [
+    "Founder conflict",
+    "Market crash"
+   ],
+   "funding": {
+    "amount": 70000000,
+    "currency": "USD",
+    "usd": 70000000,
+    "quote": "having raised over $70 million through venture capital",
+    "label": "Over",
+    "source": "https://en.wikipedia.org/wiki/GovWorks"
+   },
+   "obituary": "A government-services web portal whose rise and fall was filmed for the 2001 documentary Startup.com. It went bankrupt when the dot-com bubble burst.",
+   "lesson": "Founder relationships are the startup's load-bearing wall. Agree on roles before the money arrives.",
+   "sources": [
+    {
+     "title": "Wikipedia: GovWorks",
+     "url": "https://en.wikipedia.org/wiki/GovWorks",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1376392779",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "gowalla",
+   "name": "Gowalla",
+   "born": 2007,
+   "born_basis": "founded",
+   "died": 2012,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Acquired, then shut down"
+   ],
+   "funding": {
+    "amount": 8400000,
+    "currency": "USD",
+    "usd": 8400000,
+    "quote": "Gowalla had raised $8.4 million in a round of venture capital funding",
+    "label": "Round (2009)",
+    "source": "https://en.wikipedia.org/wiki/Gowalla"
+   },
+   "obituary": "A location-based check-in app. Facebook acquired it in December 2011 and the service closed in 2012 (it was relaunched in 2023).",
+   "lesson": "In a two-horse race, second place often gets nothing. Find ground the leader cannot take.",
+   "sources": [
+    {
+     "title": "Wikipedia: Gowalla",
+     "url": "https://en.wikipedia.org/wiki/Gowalla",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1386301015",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "greensill-capital",
+   "name": "Greensill Capital",
+   "born": 2011,
+   "born_basis": "founded",
+   "died": 2021,
+   "sector": "Fintech & Crypto",
+   "country": "United Kingdom",
+   "causes": [
+    "ran-out-of-cash",
+    "regulation"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "Regulation & legal"
+   ],
+   "funding": {
+    "amount": 800000000,
+    "currency": "USD",
+    "usd": 800000000,
+    "quote": "In early 2019, Softbank invested $800 million in the company",
+    "label": "One investment (2019)",
+    "source": "https://en.wikipedia.org/wiki/Greensill_Capital"
+   },
+   "obituary": "A supply-chain finance firm founded by Lex Greensill, in which SoftBank's Vision Fund invested $800 million in 2019. Defaults by the GFG Alliance, a large borrower, contributed to its collapse, and it filed for insolvency protection on 8 March 2021.",
+   "lesson": "If one insurer or funder can switch your business off, that is your biggest risk.",
+   "sources": [
+    {
+     "title": "Wikipedia: Greensill Capital",
+     "url": "https://en.wikipedia.org/wiki/Greensill_Capital",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390981299",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "grooveshark",
+   "name": "Grooveshark",
+   "born": 2006,
+   "born_basis": "founded",
+   "died": 2015,
+   "sector": "Media & Streaming",
+   "country": "United States",
+   "causes": [
+    "regulation"
+   ],
+   "cause_labels": [
+    "Regulation & legal"
+   ],
+   "funding": {
+    "amount": 1000000,
+    "currency": "USD",
+    "usd": 1000000,
+    "quote": "As of 2009, Grooveshark had secured almost $1 million in seed funding.",
+    "label": "Seed (approx.)",
+    "source": "https://en.wikipedia.org/wiki/Grooveshark"
+   },
+   "obituary": "A web music service where users uploaded tracks for anyone to stream. Major labels sued for copyright infringement, and the service shut down in 2015 as part of a settlement.",
+   "lesson": "If your inventory belongs to someone else, get the licence first. Legal risk compounds with growth.",
+   "sources": [
+    {
+     "title": "Wikipedia: Grooveshark",
+     "url": "https://en.wikipedia.org/wiki/Grooveshark",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391793953",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "homejoy",
+   "name": "Homejoy",
+   "born": 2010,
+   "born_basis": "founded",
+   "died": 2015,
+   "sector": "Marketplaces & Logistics",
+   "country": "United States",
+   "causes": [
+    "unit-economics",
+    "regulation"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Regulation & legal"
+   ],
+   "funding": {
+    "amount": 38000000,
+    "currency": "USD",
+    "usd": 38000000,
+    "quote": "the total raised from both rounds was around $38 million",
+    "label": "Total (approx.)",
+    "source": "https://en.wikipedia.org/wiki/Homejoy"
+   },
+   "obituary": "An on-demand home-cleaning platform operating in over 31 cities in three countries. It shut down on July 31, 2015, amid lawsuits over whether its workers were contractors or employees.",
+   "lesson": "Marketplaces leak: once customers find a good cleaner, they rebook directly. Measure repeat rate through the platform.",
+   "sources": [
+    {
+     "title": "Wikipedia: Homejoy",
+     "url": "https://en.wikipedia.org/wiki/Homejoy",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390919607",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "houseparty",
+   "name": "Houseparty",
+   "born": 2016,
+   "born_basis": "founded",
+   "died": 2021,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down"
+   ],
+   "funding": {
+    "amount": 52000000,
+    "currency": "USD",
+    "usd": 52000000,
+    "quote": "The company raised $52 million in venture capital funding from Sequoia Capital in late 2016.",
+    "label": "Round from Sequoia (2016)",
+    "source": "https://en.wikipedia.org/wiki/Houseparty_(app)"
+   },
+   "obituary": "A group video chat app built by the Meerkat team that surged during COVID-19 lockdowns. Epic Games acquired it in 2019 and retired the app in 2021.",
+   "lesson": "A spike in usage driven by circumstances is not product-market fit. Know what your users do after the moment passes.",
+   "sources": [
+    {
+     "title": "Wikipedia: Houseparty (app)",
+     "url": "https://en.wikipedia.org/wiki/Houseparty_(app)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1388588081",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "humane",
+   "name": "Humane",
+   "born": 2018,
+   "born_basis": "founded",
+   "died": 2025,
+   "sector": "Consumer Hardware",
+   "country": "United States",
+   "causes": [
+    "product-failure",
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "Product failure",
+    "Acquired, then shut down"
+   ],
+   "funding": {
+    "amount": 230000000,
+    "currency": "USD",
+    "usd": 230000000,
+    "quote": "By November 2023, the company had raised $230 million",
+    "label": "Total (by 2023)",
+    "source": "https://en.wikipedia.org/wiki/Humane_Inc."
+   },
+   "obituary": "A company founded by two former Apple employees that built the AI Pin, a wearable voice assistant. The device started shipping in April 2024 to poor reviews; in February 2025 HP bought most of the company and the AI Pin was discontinued.",
+   "lesson": "A new device category must beat the phone already in the user's pocket at something specific.",
+   "sources": [
+    {
+     "title": "Wikipedia: Humane Inc.",
+     "url": "https://en.wikipedia.org/wiki/Humane_Inc.",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390996566",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "hyperloop-one",
+   "name": "Hyperloop One",
+   "born": 2014,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 485000000,
+    "currency": "USD",
+    "usd": 485000000,
+    "quote": "Hyperloop One had raised over $485 million as of May 2019.",
+    "label": "Over (by 2019)",
+    "source": "https://en.wikipedia.org/wiki/Hyperloop_One"
+   },
+   "obituary": "A company that tried to commercialise the hyperloop concept of pods in low-pressure tubes, carrying its first passengers in a test in November 2020. In February 2022 it laid off about half its staff and shifted from passengers to freight, and it ceased operations on December 31, 2023.",
+   "lesson": "Moonshots need a fundable path to a first paying customer.",
+   "sources": [
+    {
+     "title": "Wikipedia: Hyperloop One",
+     "url": "https://en.wikipedia.org/wiki/Hyperloop_One",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391124693",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "irl",
+   "name": "IRL",
+   "born": 2016,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "fraud"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct"
+   ],
+   "funding": {
+    "amount": 170000000,
+    "currency": "USD",
+    "usd": 170000000,
+    "quote": "raised about $170 million from investors",
+    "label": "Series C (2021)",
+    "source": "https://www.sec.gov/newsroom/press-releases/2024-92"
+   },
+   "obituary": "A group-messaging and events app that raised a SoftBank-led $170 million round at a $1.17 billion valuation in 2021. A board investigation found 95% of its users were 'automated or from bots', and it shut down in June 2023. In July 2024 the SEC charged its founder with fraud; those are allegations, not a conviction.",
+   "lesson": "Paid installs are not organic growth. Investors and boards must see how users were acquired.",
+   "sources": [
+    {
+     "title": "TechCrunch: IRL to shut down after admitting 95% of its users were fake (26 Jun 2023)",
+     "url": "https://techcrunch.com/2023/06/26/irl-shut-down-fake-users/",
+     "kind": "press"
+    },
+    {
+     "title": "SEC press release 2024-92 (31 Jul 2024)",
+     "url": "https://www.sec.gov/newsroom/press-releases/2024-92",
+     "kind": "press"
+    },
+    {
+     "title": "Delaware Court of Chancery opinion, Shafi v. Get Together (2025)",
+     "url": "https://courts.delaware.gov/Opinions/Download.aspx?id=376110",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "slug": "jaiku",
+   "name": "Jaiku",
+   "born": 2006,
+   "born_basis": "founded",
+   "died": 2012,
+   "sector": "Social & Consumer Apps",
+   "country": "Finland",
+   "causes": [
+    "acquired-and-shut",
+    "competition"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down",
+    "Outcompeted"
+   ],
+   "funding": null,
+   "obituary": "A Finnish micro-blogging and lifestreaming service founded a month before Twitter. Google bought it in October 2007 and later shut it down.",
+   "lesson": "An acquisition can be a graveyard. Founders should know what the buyer plans to do with the product.",
+   "sources": [
+    {
+     "title": "Wikipedia: Jaiku",
+     "url": "https://en.wikipedia.org/wiki/Jaiku",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391269395",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "jawbone",
+   "name": "Jawbone",
+   "born": 1999,
+   "born_basis": "founded",
+   "died": 2017,
+   "sector": "Consumer Hardware",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Ran out of cash"
+   ],
+   "funding": null,
+   "obituary": "Maker of Jambox speakers, Bluetooth headsets and UP fitness trackers. The company was liquidated in July 2017.",
+   "lesson": "Hardware startups compete on cash as much as design. Plan for long cycles and costly returns.",
+   "sources": [
+    {
+     "title": "Wikipedia: Jawbone (company)",
+     "url": "https://en.wikipedia.org/wiki/Jawbone_(company)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391269523",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "jet-com",
+   "name": "Jet.com",
+   "born": 2014,
+   "born_basis": "founded",
+   "died": 2020,
+   "sector": "E-commerce & Retail",
+   "country": "United States",
+   "causes": [
+    "acquired-and-shut",
+    "competition"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down",
+    "Outcompeted"
+   ],
+   "funding": {
+    "amount": 820000000,
+    "currency": "USD",
+    "usd": 820000000,
+    "quote": "Jet.com raised $820 million over four venture rounds",
+    "label": "Total (four rounds)",
+    "source": "https://en.wikipedia.org/wiki/Jet.com"
+   },
+   "obituary": "An e-commerce site co-founded by Marc Lore to compete with Amazon on price. Walmart bought it in 2016 and folded Jet.com into Walmart.com after sales slumped.",
+   "lesson": "An acquisition can be a win for founders and an end for the product at once.",
+   "sources": [
+    {
+     "title": "Wikipedia: Jet.com",
+     "url": "https://en.wikipedia.org/wiki/Jet.com",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1386441977",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "juicero",
+   "name": "Juicero",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2017,
+   "sector": "Consumer Hardware",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Broken unit economics"
+   ],
+   "funding": {
+    "amount": 120000000,
+    "currency": "USD",
+    "usd": 120000000,
+    "quote": "From 2014 to 2017, the San Francisco-based firm received $120 million in startup venture capital from investors.",
+    "label": "Total venture capital",
+    "source": "https://en.wikipedia.org/wiki/Juicero"
+   },
+   "obituary": "A Wi-Fi-connected juice press that used proprietary packets of chopped produce sold by subscription. Reporters showed the packets could be squeezed by hand, and the company shut down in 2017.",
+   "lesson": "If customers can get the result without your hardware, the hardware is the problem.",
+   "sources": [
+    {
+     "title": "Wikipedia: Juicero",
+     "url": "https://en.wikipedia.org/wiki/Juicero",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390496337",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "juno",
+   "name": "Juno",
+   "born": 2016,
+   "born_basis": "founded",
+   "died": 2019,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "regulation"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Regulation & legal"
+   ],
+   "funding": null,
+   "obituary": "A New York ride-hailing service that took lower commissions to attract drivers. It was acquired by Gett in 2017 and ceased operations in November 2019, citing New York regulations.",
+   "lesson": "Treating drivers better is a cost advantage only if it survives the price war.",
+   "sources": [
+    {
+     "title": "Wikipedia: Juno (company)",
+     "url": "https://en.wikipedia.org/wiki/Juno_(company)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390942046",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "katerra",
+   "name": "Katerra",
+   "born": 2015,
+   "born_basis": "founded",
+   "died": 2021,
+   "sector": "Marketplaces & Logistics",
+   "country": "United States",
+   "causes": [
+    "premature-scaling",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "Premature scaling",
+    "Broken unit economics"
+   ],
+   "funding": {
+    "amount": 2000000000,
+    "currency": "USD",
+    "usd": 2000000000,
+    "quote": "Softbank's Vision Fund had reportedly invested more than $2 billion in Katerra in total",
+    "label": "SoftBank total (more than)",
+    "source": "https://en.wikipedia.org/wiki/Katerra"
+   },
+   "obituary": "A construction-technology company that designed buildings with its own software and made components in its own factories. Despite more than $2 billion from SoftBank's Vision Fund, including a bailout in December 2020, it filed for bankruptcy in 2021.",
+   "lesson": "Vertical integration in a low-margin industry multiplies fixed costs before it saves any.",
+   "sources": [
+    {
+     "title": "Wikipedia: Katerra",
+     "url": "https://en.wikipedia.org/wiki/Katerra",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390961559",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "kitty-hawk",
+   "name": "Kitty Hawk",
+   "born": 2010,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Ran out of cash"
+   ],
+   "funding": null,
+   "obituary": "A Larry Page-backed company that developed electric ultralight aircraft and air taxis. It wound down in 2022.",
+   "lesson": "A personal-aviation market requires regulators, infrastructure and buyers all at once.",
+   "sources": [
+    {
+     "title": "Wikipedia: Kitty Hawk Corporation",
+     "url": "https://en.wikipedia.org/wiki/Kitty_Hawk_Corporation",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390953672",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "klout",
+   "name": "Klout",
+   "born": 2008,
+   "born_basis": "founded",
+   "died": 2018,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "acquired-and-shut",
+    "regulation"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down",
+    "Regulation & legal"
+   ],
+   "funding": {
+    "amount": 30000000,
+    "currency": "USD",
+    "usd": 30000000,
+    "quote": "In January 2012, Klout was able to raise an estimated $30 million from a host of venture capital firms.",
+    "label": "Round (2012)",
+    "source": "https://en.wikipedia.org/wiki/Klout"
+   },
+   "obituary": "A service that scored people's social media influence from 1 to 100. Lithium Technologies acquired it in 2014 and closed it on May 25, 2018, the same day Europe's General Data Protection Regulation came into force.",
+   "lesson": "Products built on scraping or scoring people carry regulatory risk. Assume data rules will tighten.",
+   "sources": [
+    {
+     "title": "Wikipedia: Klout",
+     "url": "https://en.wikipedia.org/wiki/Klout",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1386205472",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "kozmo-com",
+   "name": "Kozmo.com",
+   "born": 1998,
+   "born_basis": "founded",
+   "died": 2001,
+   "sector": "Food & Agriculture",
+   "country": "United States",
+   "causes": [
+    "unit-economics",
+    "market-crash"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Market crash"
+   ],
+   "funding": {
+    "amount": 250000000,
+    "currency": "USD",
+    "usd": 250000000,
+    "quote": "The company had raised probably about $250 million",
+    "label": "Approximate total",
+    "source": "https://en.wikipedia.org/wiki/Kozmo.com"
+   },
+   "obituary": "Promised free one-hour delivery of videos, snacks and more in several US cities. It was out of business by April 2001 and is often cited as a symbol of the dot-com bubble.",
+   "lesson": "'Free delivery' is a cost someone pays. If not the customer, it had better be the supplier.",
+   "sources": [
+    {
+     "title": "Wikipedia: Kozmo.com",
+     "url": "https://en.wikipedia.org/wiki/Kozmo.com",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390397445",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "lilium",
+   "name": "Lilium",
+   "born": 2015,
+   "born_basis": "founded",
+   "died": 2025,
+   "sector": "Mobility & EV",
+   "country": "Germany",
+   "causes": [
+    "ran-out-of-cash",
+    "product-failure"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "Product failure"
+   ],
+   "funding": {
+    "amount": 240000000,
+    "currency": "USD",
+    "usd": 240000000,
+    "quote": "In March 2020, Lilium raised $240 million in funding led by Tencent",
+    "label": "One round (2020)",
+    "source": "https://en.wikipedia.org/wiki/Lilium_GmbH"
+   },
+   "obituary": "A Munich developer of the Lilium Jet, an electric air taxi whose prototype used 36 electrically powered propellers that tilted for vertical take-off. It forecast large uncovered capital needs before certification, ceased operations in December 2024 after failing to agree a €50 million loan with the Bavarian government, and, after an investor group agreed to buy parts of the business, filed for insolvency again in February 2025.",
+   "lesson": "Certification timelines in aviation are measured in years. Fund for the longest plausible path.",
+   "sources": [
+    {
+     "title": "Wikipedia: Lilium GmbH",
+     "url": "https://en.wikipedia.org/wiki/Lilium_GmbH",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390953579",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "lily",
+   "name": "Lily",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2017,
+   "sector": "Consumer Hardware",
+   "country": "United States",
+   "causes": [
+    "product-failure",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Product failure",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 14000000,
+    "currency": "USD",
+    "usd": 14000000,
+    "quote": "In December 2015, Lily reportedly closed a Series A funding round of $14 million, led by Spark Capital.",
+    "label": "Series A",
+    "source": "https://en.wikipedia.org/wiki/Lily_Robotics"
+   },
+   "obituary": "An autonomous flying camera that followed users via a wearable tracker. It collected about 60,000 pre-orders and over $34 million in pre-sale revenue, then told customers in January 2017 that the camera could not be produced; it filed for bankruptcy and asked the court to approve refunds of pre-order payments.",
+   "lesson": "Pre-orders are a loan from customers. If you cannot manufacture, they become a liability.",
+   "sources": [
+    {
+     "title": "Wikipedia: Lily Robotics",
+     "url": "https://en.wikipedia.org/wiki/Lily_Robotics",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390364404",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "livingsocial",
+   "name": "LivingSocial",
+   "born": 2007,
+   "born_basis": "founded",
+   "died": 2016,
+   "sector": "E-commerce & Retail",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Broken unit economics"
+   ],
+   "funding": {
+    "amount": 800000000,
+    "currency": "USD",
+    "usd": 800000000,
+    "quote": "By 2011, LivingSocial had raised over $800 million in venture capital funds.",
+    "label": "Over (by 2011)",
+    "source": "https://en.wikipedia.org/wiki/LivingSocial"
+   },
+   "obituary": "A daily-deals marketplace that had launched deals in 25 cities by July 2010 and grew to nearly 70 million members by 2013. Groupon acquired it in 2016.",
+   "lesson": "Discount-driven growth trains customers to wait for discounts.",
+   "sources": [
+    {
+     "title": "Wikipedia: LivingSocial",
+     "url": "https://en.wikipedia.org/wiki/LivingSocial",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1388059412",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "lordstown-motors",
+   "name": "Lordstown Motors",
+   "born": 2018,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "product-failure",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Product failure",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 170000000,
+    "currency": "USD",
+    "usd": 170000000,
+    "quote": "In November 2022, Foxconn agreed to invest another US$170 million in Lordstown",
+    "label": "Agreed investment (2022)",
+    "source": "https://en.wikipedia.org/wiki/Nu_Ride_Inc."
+   },
+   "obituary": "An Ohio EV-truck startup based in a former GM plant that built the Endurance pickup. It filed for Chapter 11 in 2023 after a dispute with Foxconn and re-emerged as a shell, Nu Ride Inc.",
+   "lesson": "Pre-orders without binding deposits are not demand.",
+   "sources": [
+    {
+     "title": "Wikipedia: Nu Ride Inc.",
+     "url": "https://en.wikipedia.org/wiki/Nu_Ride_Inc.",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390977151",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "lytro",
+   "name": "Lytro",
+   "born": 2006,
+   "born_basis": "founded",
+   "died": 2018,
+   "sector": "Consumer Hardware",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "pivot-gone-wrong"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Pivot gone wrong"
+   ],
+   "funding": {
+    "amount": 140000000,
+    "currency": "USD",
+    "usd": 140000000,
+    "quote": "By this point, the company had received $140 million in 4 rounds from 8 investors.",
+    "label": "Total (4 rounds)",
+    "source": "https://en.wikipedia.org/wiki/Lytro"
+   },
+   "obituary": "Developer of some of the first commercially available light-field cameras. In 2015 it pivoted to Immerge, a high-end camera for capturing virtual-reality environments, and it ceased operations in late March 2018, with many former employees moving to Google.",
+   "lesson": "A breakthrough technology still needs a job customers will pay for.",
+   "sources": [
+    {
+     "title": "Wikipedia: Lytro",
+     "url": "https://en.wikipedia.org/wiki/Lytro",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390889792",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "mailbox",
+   "name": "Mailbox",
+   "born": 2013,
+   "born_basis": "launched",
+   "died": 2016,
+   "sector": "Enterprise & Dev Tools",
+   "country": "United States",
+   "causes": [
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down"
+   ],
+   "funding": null,
+   "obituary": "A swipe-based email app whose February 2013 launch drew a waiting list of over 380,000. Dropbox acquired its maker, Orchestra, in March 2013 and discontinued Mailbox on February 26, 2016.",
+   "lesson": "A feature-sized product is often worth more to a buyer as a team than as a product.",
+   "sources": [
+    {
+     "title": "Wikipedia: Mailbox (application)",
+     "url": "https://en.wikipedia.org/wiki/Mailbox_(application)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1388572222",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "meerkat",
+   "name": "Meerkat",
+   "born": 2015,
+   "born_basis": "founded",
+   "died": 2016,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "pivot-gone-wrong"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Pivot gone wrong"
+   ],
+   "funding": {
+    "amount": 12000000,
+    "currency": "USD",
+    "usd": 12000000,
+    "quote": "The company raised $12 million in venture capital funding from Greylock Partners in March 2015.",
+    "label": "Series A",
+    "source": "https://en.wikipedia.org/wiki/Meerkat_(app)"
+   },
+   "obituary": "A live-streaming app that exploded at South by Southwest in 2015. Twitter cut off its access to the social graph and launched Periscope; Meerkat's team later pivoted to Houseparty.",
+   "lesson": "If your growth runs through someone else's platform, that platform can switch it off. Own your distribution.",
+   "sources": [
+    {
+     "title": "Wikipedia: Meerkat (app)",
+     "url": "https://en.wikipedia.org/wiki/Meerkat_(app)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1388576994",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "mixer",
+   "name": "Mixer",
+   "born": 2016,
+   "born_basis": "founded",
+   "died": 2020,
+   "sector": "Media & Streaming",
+   "country": "United States",
+   "causes": [
+    "acquired-and-shut",
+    "competition"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down",
+    "Outcompeted"
+   ],
+   "funding": null,
+   "obituary": "A low-latency game-streaming platform launched as Beam and acquired by Microsoft, which signed star streamers to exclusive deals. It could not catch Twitch and was shut down in 2020.",
+   "lesson": "Buying supply (stars) does not buy demand (viewers). Two-sided markets need both sides to stick.",
+   "sources": [
+    {
+     "title": "Wikipedia: Mixer (service)",
+     "url": "https://en.wikipedia.org/wiki/Mixer_(service)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1393102476",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "mobike",
+   "name": "Mobike",
+   "born": 2015,
+   "born_basis": "founded",
+   "died": 2020,
+   "sector": "Mobility & EV",
+   "country": "China",
+   "causes": [
+    "acquired-and-shut",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down",
+    "Broken unit economics"
+   ],
+   "funding": {
+    "amount": 600000000,
+    "currency": "USD",
+    "usd": 600000000,
+    "quote": "In June 2017, Mobike raised $600 million USD in Series E funding",
+    "label": "Series E",
+    "source": "https://en.wikipedia.org/wiki/Meituan_Bike"
+   },
+   "obituary": "A station-less bike-sharing system that became the world's largest shared bicycle operator. Meituan bought it for US$2.7 billion in 2018 and rebranded it; the Mobike app was shut down in December 2020.",
+   "lesson": "A subsidy war ends when one funder stops. Make sure you can survive that day.",
+   "sources": [
+    {
+     "title": "Wikipedia: Meituan Bike",
+     "url": "https://en.wikipedia.org/wiki/Meituan_Bike",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390949955",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "moviepass",
+   "name": "MoviePass",
+   "born": 2011,
+   "born_basis": "founded",
+   "died": 2020,
+   "sector": "Media & Streaming",
+   "country": "United States",
+   "causes": [
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "Broken unit economics"
+   ],
+   "funding": null,
+   "obituary": "A subscription service that, after Helios and Matheson bought it in 2017, cut its price to $9.95 a month for up to one film a day; for each film, the ticket's cost was loaded onto a prepaid debit card for the member to pay the cinema. Its parent company filed for Chapter 7 bankruptcy in January 2020 and ceased operations (co-founder Stacy Spikes later relaunched the brand).",
+   "lesson": "Growth bought by selling a dollar for less than a dollar is not growth. Price for heavy users.",
+   "sources": [
+    {
+     "title": "Wikipedia: MoviePass",
+     "url": "https://en.wikipedia.org/wiki/MoviePass",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390911260",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "mt-gox",
+   "name": "Mt. Gox",
+   "born": 2010,
+   "born_basis": "founded",
+   "died": 2014,
+   "sector": "Fintech & Crypto",
+   "country": "Japan",
+   "causes": [
+    "fraud",
+    "product-failure"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct",
+    "Product failure"
+   ],
+   "funding": null,
+   "obituary": "A Tokyo bitcoin exchange that handled over 70% of bitcoin transactions by early 2014. It suspended trading and filed for bankruptcy after losing around 750,000 customer bitcoins; CEO Mark Karpelès was later found guilty of falsifying data.",
+   "lesson": "Security is the product for a custody business. One breach can end everything.",
+   "sources": [
+    {
+     "title": "Wikipedia: Mt. Gox",
+     "url": "https://en.wikipedia.org/wiki/Mt._Gox",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1388542612",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "munchery",
+   "name": "Munchery",
+   "born": 2010,
+   "born_basis": "founded",
+   "died": 2019,
+   "sector": "Food & Agriculture",
+   "country": "United States",
+   "causes": [
+    "unit-economics",
+    "premature-scaling"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Premature scaling"
+   ],
+   "funding": {
+    "amount": 125000000,
+    "currency": "USD",
+    "usd": 125000000,
+    "quote": "sank $125 million in the company",
+    "label": "Total",
+    "source": "https://en.wikipedia.org/wiki/Munchery"
+   },
+   "obituary": "A prepared-meal delivery service in San Francisco, Seattle and New York. It shut down abruptly on January 21, 2019.",
+   "lesson": "Owning kitchens and delivery means owning every cost. Expansion multiplies the losses if unit economics are negative.",
+   "sources": [
+    {
+     "title": "Wikipedia: Munchery",
+     "url": "https://en.wikipedia.org/wiki/Munchery",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390935310",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "nikola",
+   "name": "Nikola",
+   "born": 2014,
+   "born_basis": "founded",
+   "died": 2025,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "fraud",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct",
+    "Ran out of cash"
+   ],
+   "funding": null,
+   "obituary": "A hydrogen and battery-electric truck maker named after Nikola Tesla. It went public in June 2020, when its market value briefly exceeded Ford's. A federal grand jury indicted founder Trevor Milton on fraud counts in July 2021, and the company filed for Chapter 11 bankruptcy in February 2025. Milton was pardoned in March 2025.",
+   "lesson": "A staged demo is not a product. Valuations built on claims collapse when claims meet trucks.",
+   "sources": [
+    {
+     "title": "Wikipedia: Nikola Corporation",
+     "url": "https://en.wikipedia.org/wiki/Nikola_Corporation",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390945400",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "northvolt",
+   "name": "Northvolt",
+   "born": 2015,
+   "born_basis": "founded",
+   "died": 2025,
+   "sector": "Climate & Energy",
+   "country": "Sweden",
+   "causes": [
+    "premature-scaling",
+    "product-failure"
+   ],
+   "cause_labels": [
+    "Premature scaling",
+    "Product failure"
+   ],
+   "funding": {
+    "amount": 1200000000,
+    "currency": "USD",
+    "usd": 1200000000,
+    "quote": "On 22 August 2023, Northvolt raised $1.2 billion",
+    "label": "One raise (2023)",
+    "source": "https://en.wikipedia.org/wiki/Northvolt"
+   },
+   "obituary": "A Swedish battery maker founded by former Tesla executives that planned plants across Europe and North America. Production problems led to US Chapter 11 in November 2024 and Swedish bankruptcy in March 2025, the largest in modern Swedish history.",
+   "lesson": "Expanding to many sites before the first one hits yield multiplies the problem.",
+   "sources": [
+    {
+     "title": "Wikipedia: Northvolt",
+     "url": "https://en.wikipedia.org/wiki/Northvolt",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390978460",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "ofo",
+   "name": "ofo",
+   "born": 2014,
+   "born_basis": "founded",
+   "died": 2020,
+   "sector": "Mobility & EV",
+   "country": "China",
+   "causes": [
+    "unit-economics",
+    "premature-scaling"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Premature scaling"
+   ],
+   "funding": {
+    "amount": 700000000,
+    "currency": "USD",
+    "usd": 700000000,
+    "quote": "In July 2017, ofo announced US$700 million of additional funding",
+    "label": "One round (2017)",
+    "source": "https://en.wikipedia.org/wiki/Ofo_(company)"
+   },
+   "obituary": "A Beijing dockless bike-sharing company that deployed over 10 million bicycles in 250 cities. It sharply cut operations in 2018 and had largely collapsed by 2020.",
+   "lesson": "Subsidising hardware that customers can damage at no cost is an expensive way to buy users.",
+   "sources": [
+    {
+     "title": "Wikipedia: Ofo (company)",
+     "url": "https://en.wikipedia.org/wiki/Ofo_(company)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390952382",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "olive-ai",
+   "name": "Olive AI",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Health & Bio",
+   "country": "United States",
+   "causes": [
+    "ran-out-of-cash",
+    "premature-scaling"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "Premature scaling"
+   ],
+   "funding": {
+    "amount": 848000000,
+    "currency": "USD",
+    "usd": 848000000,
+    "quote": "raised $848 million in venture capital",
+    "label": "Total (reported)",
+    "source": "https://www.beckershospitalreview.com/capital/healthcare-rcm-unicorn-to-shut-down/"
+   },
+   "obituary": "A Columbus, Ohio healthcare-automation company. In 2021 it raised $400 million at a $4 billion valuation and said its AI was in place at more than 900 hospitals. It sold its last business units to Waystar and Humata Health and shut down in October 2023.",
+   "lesson": "Selling a broad automation promise instead of one clearly measured outcome makes renewals hard.",
+   "sources": [
+    {
+     "title": "Becker's Hospital Review: Olive AI to shut down (31 Oct 2023)",
+     "url": "https://www.beckershospitalreview.com/capital/healthcare-rcm-unicorn-to-shut-down/",
+     "kind": "press"
+    },
+    {
+     "title": "Fierce Healthcare: Olive AI sells two key businesses, winds down (31 Oct 2023)",
+     "url": "https://www.fiercehealthcare.com/health-tech/once-high-flying-unicorn-olive-ai-sells-two-key-businesses-winds-down-operations",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "slug": "orkut",
+   "name": "Orkut",
+   "born": 2004,
+   "born_basis": "founded",
+   "died": 2014,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Acquired, then shut down"
+   ],
+   "funding": null,
+   "obituary": "A Google-run social network named after its creator, one of the most visited websites in India and Brazil in 2008. It competed with Myspace and Facebook, and Google closed it on September 30, 2014.",
+   "lesson": "Winning a few markets is not winning. Network effects are local and can reverse.",
+   "sources": [
+    {
+     "title": "Wikipedia: Orkut",
+     "url": "https://en.wikipedia.org/wiki/Orkut",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1393284128",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "ozy-media",
+   "name": "Ozy Media",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2021,
+   "sector": "Media & Streaming",
+   "country": "United States",
+   "causes": [
+    "fraud"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct"
+   ],
+   "funding": {
+    "amount": 35000000,
+    "currency": "USD",
+    "usd": 35000000,
+    "quote": "In November 2019 Ozy announced a Series C round of $35 million, led by businessman Marc Lasry.",
+    "label": "Series C",
+    "source": "https://en.wikipedia.org/wiki/Ozy_Media"
+   },
+   "obituary": "A digital media company founded by Carlos Watson and Samir Rao. After a 2021 New York Times investigation, the board announced it would cease operations; Ozy Media and Watson were convicted of fraud at trial in July 2024.",
+   "lesson": "Inflated audience and revenue figures can raise money but not keep it. Investors eventually check.",
+   "sources": [
+    {
+     "title": "Wikipedia: Ozy Media",
+     "url": "https://en.wikipedia.org/wiki/Ozy_Media",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390923791",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "parse",
+   "name": "Parse",
+   "born": 2011,
+   "born_basis": "founded",
+   "died": 2017,
+   "sector": "Enterprise & Dev Tools",
+   "country": "United States",
+   "causes": [
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down"
+   ],
+   "funding": {
+    "amount": 5500000,
+    "currency": "USD",
+    "usd": 5500000,
+    "quote": "On November 9, 2011, it raised $5.5 million in venture capital funding.",
+    "label": "Round (2011)",
+    "source": "https://en.wikipedia.org/wiki/Parse,_Inc."
+   },
+   "obituary": "A mobile back-end-as-a-service platform acquired by Facebook in 2013 and shut down in January 2017; it was open-sourced before the shutdown.",
+   "lesson": "If you build on someone else's platform, have an exit plan for your data.",
+   "sources": [
+    {
+     "title": "Wikipedia: Parse, Inc.",
+     "url": "https://en.wikipedia.org/wiki/Parse,_Inc.",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390936270",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "path",
+   "name": "Path",
+   "born": 2010,
+   "born_basis": "founded",
+   "died": 2018,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "no-market-need"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "No market need"
+   ],
+   "funding": {
+    "amount": 25000000,
+    "currency": "USD",
+    "usd": 25000000,
+    "quote": "On January 11, 2014, the company announced it had raised another $25 million in venture funding",
+    "label": "One reported round (2014)",
+    "source": "https://en.wikipedia.org/wiki/Path_(social_network)"
+   },
+   "obituary": "A private, small-circle social network founded by Shawn Fanning and ex-Facebook executive Dave Morin. It reportedly turned down a $100 million offer from Google in 2011, was sold to Kakao in 2015 and was later shut down.",
+   "lesson": "A beautiful niche product still needs a reason to switch. Turning down an exit is a bet that you can out-grow the giants.",
+   "sources": [
+    {
+     "title": "Wikipedia: Path (social network)",
+     "url": "https://en.wikipedia.org/wiki/Path_(social_network)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1384341649",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "pear-therapeutics",
+   "name": "Pear Therapeutics",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Health & Bio",
+   "country": "United States",
+   "causes": [
+    "regulation",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "Regulation & legal",
+    "Broken unit economics"
+   ],
+   "funding": {
+    "amount": 175000000,
+    "currency": "USD",
+    "usd": 175000000,
+    "quote": "only raised $175 million",
+    "label": "SPAC proceeds",
+    "source": "https://cases.stretto.com/public/X237/12136/PLEADINGS/1213604072380000000152.pdf"
+   },
+   "obituary": "A Boston pioneer of prescription digital therapeutics, apps cleared by the FDA for substance use disorder, opioid use disorder and insomnia. Prescriptions grew, but it had less success convincing insurers to cover the products. Its December 2021 SPAC merger raised $175 million, less than half the $400 million expected; it filed for Chapter 11 in April 2023 and its assets were auctioned for $6.05 million.",
+   "lesson": "Regulatory approval is not reimbursement. Know who pays before you build.",
+   "sources": [
+    {
+     "title": "Pear Therapeutics Chapter 11 filing: Motion to Approve Bid Procedures (Apr 2023)",
+     "url": "https://cases.stretto.com/public/X237/12136/PLEADINGS/1213604072380000000152.pdf",
+     "kind": "press"
+    },
+    {
+     "title": "MobiHealthNews: Pear Therapeutics assets sold for $6M at auction (19 May 2023)",
+     "url": "https://www.mobihealthnews.com/news/pear-therapeutics-assets-sold-6m-auction-after-bankruptcy",
+     "kind": "press"
+    },
+    {
+     "title": "MedCity News: Pear Therapeutics files for bankruptcy (10 Apr 2023)",
+     "url": "https://medcitynews.com/2023/04/pear-therapeutics-files-for-bankruptcy-and-plans-for-asset-auction-in-may/",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "slug": "pebble",
+   "name": "Pebble",
+   "born": 2012,
+   "born_basis": "founded",
+   "died": 2016,
+   "sector": "Consumer Hardware",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 10266845,
+    "currency": "USD",
+    "usd": 10266845,
+    "quote": "On May 18, 2012, funding closed with $10,266,845 pledged by 68,929 people.",
+    "label": "Kickstarter pledges (2012)",
+    "source": "https://en.wikipedia.org/wiki/Pebble_(watch)"
+   },
+   "obituary": "A pioneering e-paper smartwatch first funded by what was then the most-funded Kickstarter campaign. Later models were described as simple but lacking features of competitors like the Apple Watch; Pebble filed for insolvency in December 2016 and sold most of its assets to Fitbit.",
+   "lesson": "Crowdfunding proves demand from enthusiasts, not the mass market. Category creators often get out-spent.",
+   "sources": [
+    {
+     "title": "Wikipedia: Pebble (watch)",
+     "url": "https://en.wikipedia.org/wiki/Pebble_(watch)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391399826",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "pets-com",
+   "name": "Pets.com",
+   "born": 1998,
+   "born_basis": "founded",
+   "died": 2000,
+   "sector": "E-commerce & Retail",
+   "country": "United States",
+   "causes": [
+    "unit-economics",
+    "premature-scaling"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Premature scaling"
+   ],
+   "funding": {
+    "amount": 82500000,
+    "currency": "USD",
+    "usd": 82500000,
+    "quote": "went public on the NASDAQ stock exchange in February 2000 and raised $82.5 million",
+    "label": "IPO proceeds",
+    "source": "https://en.wikipedia.org/wiki/Pets.com"
+   },
+   "obituary": "An online pet-supply store famous for its sock-puppet mascot and a 2000 Super Bowl ad. Shipping heavy, low-margin goods cost more than it earned, and the site shut down in November 2000.",
+   "lesson": "Brand awareness is worthless if every order loses money. Fix margins before marketing.",
+   "sources": [
+    {
+     "title": "Wikipedia: Pets.com",
+     "url": "https://en.wikipedia.org/wiki/Pets.com",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391414069",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "powa-technologies",
+   "name": "Powa Technologies",
+   "born": 2007,
+   "born_basis": "founded",
+   "died": 2016,
+   "sector": "Fintech & Crypto",
+   "country": "United Kingdom",
+   "causes": [
+    "premature-scaling",
+    "no-market-need"
+   ],
+   "cause_labels": [
+    "Premature scaling",
+    "No market need"
+   ],
+   "funding": {
+    "amount": 76000000,
+    "currency": "USD",
+    "usd": 76000000,
+    "quote": "collecting $76 million in August 2013",
+    "label": "Series A",
+    "source": "https://en.wikipedia.org/wiki/Powa_Technologies"
+   },
+   "obituary": "A London mobile-commerce company whose PowaTag app claimed a $2.6 billion valuation; an investigation suggested about $106 million was more accurate. Deloitte was appointed administrator in February 2016.",
+   "lesson": "A self-declared valuation is not traction. Announcements are not revenue.",
+   "sources": [
+    {
+     "title": "Wikipedia: Powa Technologies",
+     "url": "https://en.wikipedia.org/wiki/Powa_Technologies",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390920771",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "pownce",
+   "name": "Pownce",
+   "born": 2007,
+   "born_basis": "founded",
+   "died": 2008,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "acquired-and-shut",
+    "competition"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down",
+    "Outcompeted"
+   ],
+   "funding": null,
+   "obituary": "A social sharing service for messages, files, events and links started by Kevin Rose, Leah Culver and Daniel Burka. Six Apart acquired it in December 2008 and shut it down two weeks later.",
+   "lesson": "Feature breadth is no defence against a simpler, faster-growing rival.",
+   "sources": [
+    {
+     "title": "Wikipedia: Pownce",
+     "url": "https://en.wikipedia.org/wiki/Pownce",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391180577",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "quadrigacx",
+   "name": "QuadrigaCX",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2019,
+   "sector": "Fintech & Crypto",
+   "country": "Canada",
+   "causes": [
+    "fraud"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct"
+   ],
+   "funding": null,
+   "obituary": "Canada's largest crypto exchange at the time of its collapse. After founder Gerald Cotten died in December 2018, up to C$250 million owed to customers was missing; in 2020 the Ontario Securities Commission concluded that Quadriga was a fraud and a Ponzi scheme.",
+   "lesson": "Key-person risk plus no controls equals catastrophe. No single person should hold the keys.",
+   "sources": [
+    {
+     "title": "Wikipedia: Quadriga (cryptocurrency exchange)",
+     "url": "https://en.wikipedia.org/wiki/Quadriga_(cryptocurrency_exchange)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390942574",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "quibi",
+   "name": "Quibi",
+   "born": 2018,
+   "born_basis": "founded",
+   "died": 2020,
+   "sector": "Media & Streaming",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "premature-scaling"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Premature scaling"
+   ],
+   "funding": {
+    "amount": 1750000000,
+    "currency": "USD",
+    "usd": 1750000000,
+    "quote": "The service raised $1.75 billion from investors.",
+    "label": "Total raised",
+    "source": "https://en.wikipedia.org/wiki/Quibi"
+   },
+   "obituary": "A Hollywood-backed streaming service built for 10-minute 'quick bites' watched on phones. It launched in April 2020 and shut down in December 2020 after falling short of its subscriber projections; its content library was later sold to Roku for less than $100 million.",
+   "lesson": "Star power and a giant war chest do not prove demand. Test whether people actually want the format before you fund the content slate.",
+   "sources": [
+    {
+     "title": "Wikipedia: Quibi",
+     "url": "https://en.wikipedia.org/wiki/Quibi",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390719455",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "rdio",
+   "name": "Rdio",
+   "born": 2010,
+   "born_basis": "founded",
+   "died": 2015,
+   "sector": "Media & Streaming",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Ran out of cash"
+   ],
+   "funding": null,
+   "obituary": "An early music-streaming service available in 85 countries. It filed for Chapter 11 in November 2015 and sold assets to Pandora; the service was discontinued in December 2015.",
+   "lesson": "In a market where content costs are set by suppliers, scale and distribution beat design.",
+   "sources": [
+    {
+     "title": "Wikipedia: Rdio",
+     "url": "https://en.wikipedia.org/wiki/Rdio",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1387807358",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "rockmelt",
+   "name": "Rockmelt",
+   "born": null,
+   "born_basis": null,
+   "died": 2013,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Acquired, then shut down"
+   ],
+   "funding": null,
+   "obituary": "A social web browser built on Chromium and backed by Marc Andreessen. It discontinued its desktop browser in 2013 and was acquired by Yahoo, which shut down its products.",
+   "lesson": "People rarely switch browsers for features that existing browsers can add as extensions.",
+   "sources": [
+    {
+     "title": "Wikipedia: Rockmelt",
+     "url": "https://en.wikipedia.org/wiki/Rockmelt",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1388562102",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "secret",
+   "name": "Secret",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2015,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "founder-conflict"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Founder conflict"
+   ],
+   "funding": {
+    "amount": 25000000,
+    "currency": "USD",
+    "usd": 25000000,
+    "quote": "On July 14, 2014, Secret announced that it had raised a $25 million Series B.",
+    "label": "Series B",
+    "source": "https://en.wikipedia.org/wiki/Secret_(app)"
+   },
+   "obituary": "An anonymous sharing app for friends, friends-of-friends and the public, launched in 2014. A Brazilian prosecutor sought an injunction against it after user complaints of bullying, a co-founder left in January 2015 over its design direction, and the app and company were shut down on April 29, 2015.",
+   "lesson": "Anonymity drives early virality and later toxicity. Design moderation before the growth curve, not after.",
+   "sources": [
+    {
+     "title": "Wikipedia: Secret (app)",
+     "url": "https://en.wikipedia.org/wiki/Secret_(app)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391274461",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "shyp",
+   "name": "Shyp",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2018,
+   "sector": "Marketplaces & Logistics",
+   "country": "United States",
+   "causes": [
+    "unit-economics",
+    "premature-scaling"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Premature scaling"
+   ],
+   "funding": {
+    "amount": 62100000,
+    "currency": "USD",
+    "usd": 62100000,
+    "quote": "The company raised a total of $62.1 million in venture-capital funding",
+    "label": "Total",
+    "source": "https://en.wikipedia.org/wiki/Shyp"
+   },
+   "obituary": "An on-demand shipping service that picked up, packed and shipped items for customers. It operated from 2013 to 2018.",
+   "lesson": "Convenience fees must cover labour. On-demand logistics rarely scale down to a single parcel.",
+   "sources": [
+    {
+     "title": "Wikipedia: Shyp",
+     "url": "https://en.wikipedia.org/wiki/Shyp",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390924368",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "sidecar",
+   "name": "Sidecar",
+   "born": 2011,
+   "born_basis": "founded",
+   "died": 2015,
+   "sector": "Mobility & EV",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 10000000,
+    "currency": "USD",
+    "usd": 10000000,
+    "quote": "The company raised US$10 million in series A funding",
+    "label": "Series A",
+    "source": "https://en.wikipedia.org/wiki/Sidecar_(company)"
+   },
+   "obituary": "A San Francisco ridesharing service founded in 2011 that, with Lyft and UberX, was covered by California's new 'transportation network company' rules in 2013. It closed on December 31, 2015, and General Motors acquired its assets in January 2016.",
+   "lesson": "Inventing the model does not guarantee winning it. In winner-take-most markets, capital is a weapon.",
+   "sources": [
+    {
+     "title": "Wikipedia: Sidecar (company)",
+     "url": "https://en.wikipedia.org/wiki/Sidecar_(company)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1314303237",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "skully",
+   "name": "Skully",
+   "born": null,
+   "born_basis": null,
+   "died": 2016,
+   "sector": "Consumer Hardware",
+   "country": "United States",
+   "causes": [
+    "ran-out-of-cash",
+    "founder-conflict"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "Founder conflict"
+   ],
+   "funding": {
+    "amount": 11000000,
+    "currency": "USD",
+    "usd": 11000000,
+    "quote": "an additional $11 million in venture capital from Intel and others",
+    "label": "Venture capital (plus crowdfunding)",
+    "source": "https://en.wikipedia.org/wiki/Skully_(helmet)"
+   },
+   "obituary": "A motorcycle helmet with a heads-up display and rear-facing camera, backed by the fastest fully funded Indiegogo campaign to date and $11 million of venture capital. Production was badly delayed; insiders estimated only 20 to 100 units had shipped when the company shut down in July 2016.",
+   "lesson": "Hardware burns cash between prototype and production. Budget for the valley.",
+   "sources": [
+    {
+     "title": "Wikipedia: Skully (helmet)",
+     "url": "https://en.wikipedia.org/wiki/Skully_(helmet)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1384822839",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "solyndra",
+   "name": "Solyndra",
+   "born": 2005,
+   "born_basis": "founded",
+   "died": 2011,
+   "sector": "Climate & Energy",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Broken unit economics"
+   ],
+   "funding": {
+    "amount": 535000000,
+    "currency": "USD",
+    "usd": 535000000,
+    "quote": "In 2009, the Obama administration co-signed $535 million in loans to Solyndra.",
+    "label": "Federal loan guarantee",
+    "source": "https://en.wikipedia.org/wiki/Solyndra"
+   },
+   "obituary": "A maker of cylindrical thin-film solar panels. Falling prices for conventional silicon panels made it uncompetitive, and it filed for bankruptcy on September 1, 2011.",
+   "lesson": "Betting on a premium technology is dangerous when the commodity alternative is getting cheaper every year.",
+   "sources": [
+    {
+     "title": "Wikipedia: Solyndra",
+     "url": "https://en.wikipedia.org/wiki/Solyndra",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1392757717",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "stumbleupon",
+   "name": "StumbleUpon",
+   "born": 2001,
+   "born_basis": "founded",
+   "died": 2018,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "pivot-gone-wrong"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Pivot gone wrong"
+   ],
+   "funding": {
+    "amount": 17000000,
+    "currency": "USD",
+    "usd": 17000000,
+    "quote": "In March 2011, the company raised $17 million from investors",
+    "label": "Round (2011)",
+    "source": "https://en.wikipedia.org/wiki/StumbleUpon"
+   },
+   "obituary": "A 'Stumble!' button that opened a random web page matched to your interests. Social feeds took over discovery, and StumbleUpon was shut down in June 2018 in favour of a new service, Mix.",
+   "lesson": "If your core behaviour becomes a feature of bigger platforms, you need a new reason to exist.",
+   "sources": [
+    {
+     "title": "Wikipedia: StumbleUpon",
+     "url": "https://en.wikipedia.org/wiki/StumbleUpon",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391153339",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "sunrise",
+   "name": "Sunrise",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2016,
+   "sector": "Enterprise & Dev Tools",
+   "country": "United States",
+   "causes": [
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down"
+   ],
+   "funding": {
+    "amount": 6000000,
+    "currency": "USD",
+    "usd": 6000000,
+    "quote": "In July 2014, Sunrise announced it had raised $6 million",
+    "label": "Series A",
+    "source": "https://en.wikipedia.org/wiki/Sunrise_Calendar"
+   },
+   "obituary": "A well-loved calendar app acquired by Microsoft, which merged its team into Outlook and discontinued the app.",
+   "lesson": "Good exits can still disappoint users. Decide which outcome you are building for.",
+   "sources": [
+    {
+     "title": "Wikipedia: Sunrise Calendar",
+     "url": "https://en.wikipedia.org/wiki/Sunrise_Calendar",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1388576540",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "synapse",
+   "name": "Synapse",
+   "born": 2014,
+   "born_basis": "founded",
+   "died": 2024,
+   "sector": "Fintech & Crypto",
+   "country": "United States",
+   "causes": [
+    "product-failure",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Product failure",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 51000000,
+    "currency": "USD",
+    "usd": 51000000,
+    "quote": "raised $51 million from investors",
+    "label": "Total",
+    "source": "https://en.wikipedia.org/wiki/Synapse_Financial_Technologies"
+   },
+   "obituary": "A banking-as-a-service company backed by Andreessen Horowitz that sat between banks and fintech apps serving about 10 million customers. It filed for bankruptcy in April 2024; the trustee found a shortfall of at least $65 million between its records and the banks', and many end customers lost access to deposits.",
+   "lesson": "In finance, ledgers and reconciliation are the product. Infrastructure failures hurt the end customer first.",
+   "sources": [
+    {
+     "title": "Wikipedia: Synapse Financial Technologies",
+     "url": "https://en.wikipedia.org/wiki/Synapse_Financial_Technologies",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1391004036",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "terraform-labs",
+   "name": "Terraform Labs",
+   "born": 2018,
+   "born_basis": "founded",
+   "died": 2024,
+   "sector": "Fintech & Crypto",
+   "country": "South Korea",
+   "causes": [
+    "fraud",
+    "market-crash"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct",
+    "Market crash"
+   ],
+   "funding": {
+    "amount": 200000000,
+    "currency": "USD",
+    "usd": 200000000,
+    "quote": "Terraform Labs raised more than $200 million from investment firms",
+    "label": "More than",
+    "source": "https://en.wikipedia.org/wiki/Terra_(blockchain)"
+   },
+   "obituary": "The startup behind the Terra blockchain and its algorithmic stablecoin TerraUSD. The May 2022 collapse wiped out almost $45 billion of market value in a week; co-founder Do Kwon pleaded guilty to two fraud charges in August 2025.",
+   "lesson": "A 'stable' product built on reflexive incentives is only stable while confidence holds.",
+   "sources": [
+    {
+     "title": "Wikipedia: Terra (blockchain)",
+     "url": "https://en.wikipedia.org/wiki/Terra_(blockchain)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390064121",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "theglobe-com",
+   "name": "theGlobe.com",
+   "born": 1995,
+   "born_basis": "founded",
+   "died": 2008,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "market-crash",
+    "no-market-need"
+   ],
+   "cause_labels": [
+    "Market crash",
+    "No market need"
+   ],
+   "funding": {
+    "amount": 27900000,
+    "currency": "USD",
+    "usd": 27900000,
+    "quote": "The company floated 3.1 million shares, raising $27.9 million",
+    "label": "IPO proceeds",
+    "source": "https://en.wikipedia.org/wiki/TheGlobe.com"
+   },
+   "obituary": "An early social networking site founded by Cornell students whose 1998 IPO posted the largest first-day gain in history to that date. Its stock collapsed after the bubble, and it ceased operations in 2008.",
+   "lesson": "A public listing is not a business model. Markets that price hype also price its absence.",
+   "sources": [
+    {
+     "title": "Wikipedia: TheGlobe.com",
+     "url": "https://en.wikipedia.org/wiki/TheGlobe.com",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390498751",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "theranos",
+   "name": "Theranos",
+   "born": 2003,
+   "born_basis": "founded",
+   "died": 2018,
+   "sector": "Health & Bio",
+   "country": "United States",
+   "causes": [
+    "fraud"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct"
+   ],
+   "funding": {
+    "amount": 700000000,
+    "currency": "USD",
+    "usd": 700000000,
+    "quote": "Theranos raised more than US$700 million from venture capitalists and private investors",
+    "label": "More than",
+    "source": "https://en.wikipedia.org/wiki/Theranos"
+   },
+   "obituary": "A blood-testing company that claimed its compact devices could run many tests from a few drops of blood; those claims were false. The company dissolved in September 2018, and founder Elizabeth Holmes was found guilty on four counts of fraud in January 2022.",
+   "lesson": "Secrecy and a famous board are not validation. In science-based businesses, insist on independent proof.",
+   "sources": [
+    {
+     "title": "Wikipedia: Theranos",
+     "url": "https://en.wikipedia.org/wiki/Theranos",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1392125543",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "turntable-fm",
+   "name": "Turntable.fm",
+   "born": 2011,
+   "born_basis": "founded",
+   "died": 2013,
+   "sector": "Media & Streaming",
+   "country": "United States",
+   "causes": [
+    "regulation"
+   ],
+   "cause_labels": [
+    "Regulation & legal"
+   ],
+   "funding": {
+    "amount": 7000000,
+    "currency": "USD",
+    "usd": 7000000,
+    "quote": "By July 2011, turntable.fm raised a $7 million round at a $35 million valuation",
+    "label": "Round (2011)",
+    "source": "https://en.wikipedia.org/wiki/Turntable.fm"
+   },
+   "obituary": "A social music site where users took turns as DJs in virtual rooms. Its music licensing limited it to users in the United States, and it shut down in December 2013.",
+   "lesson": "If licences decide where you can operate, they decide how big you can get.",
+   "sources": [
+    {
+     "title": "Wikipedia: Turntable.fm",
+     "url": "https://en.wikipedia.org/wiki/Turntable.fm",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1384353343",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "ubiome",
+   "name": "uBiome",
+   "born": 2012,
+   "born_basis": "founded",
+   "died": 2019,
+   "sector": "Health & Bio",
+   "country": "United States",
+   "causes": [
+    "fraud"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct"
+   ],
+   "funding": {
+    "amount": 350000,
+    "currency": "USD",
+    "usd": 350000,
+    "quote": "In November 2012, uBiome generated $350,000 through a crowdfunding campaign.",
+    "label": "Crowdfunding only",
+    "source": "https://en.wikipedia.org/wiki/UBiome"
+   },
+   "obituary": "A microbiome-sequencing company that sold gut-health tests. It filed for bankruptcy in 2019 after an FBI raid in an investigation over possible insurance fraud involving Medicare; in 2021 the SEC charged two co-founders with defrauding investors.",
+   "lesson": "Revenue that depends on aggressive insurance billing is fragile. Build a model that survives an audit.",
+   "sources": [
+    {
+     "title": "Wikipedia: UBiome",
+     "url": "https://en.wikipedia.org/wiki/UBiome",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390914968",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "urbanfetch",
+   "name": "Urbanfetch",
+   "born": 1999,
+   "born_basis": "founded",
+   "died": 2000,
+   "sector": "Food & Agriculture",
+   "country": "United States",
+   "causes": [
+    "competition",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "Outcompeted",
+    "Broken unit economics"
+   ],
+   "funding": null,
+   "obituary": "A one-hour delivery service in Manhattan and London with a business plan nearly identical to Kozmo's, which sued it. It closed in 2000.",
+   "lesson": "Copying a competitor's unprofitable model doubles the losses in the market.",
+   "sources": [
+    {
+     "title": "Wikipedia: Urbanfetch",
+     "url": "https://en.wikipedia.org/wiki/Urbanfetch",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1383616160",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "vanmoof",
+   "name": "VanMoof",
+   "born": 2009,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Mobility & EV",
+   "country": "Netherlands",
+   "causes": [
+    "unit-economics",
+    "product-failure"
+   ],
+   "cause_labels": [
+    "Broken unit economics",
+    "Product failure"
+   ],
+   "funding": {
+    "amount": 100000000,
+    "currency": "USD",
+    "usd": 100000000,
+    "quote": "VanMoof raised more than $100 million from venture capitalists",
+    "label": "More than",
+    "source": "https://en.wikipedia.org/wiki/VanMoof"
+   },
+   "obituary": "A Dutch e-bike maker with flagship stores from Amsterdam to Tokyo. Users reported problems including electrical malfunctions and difficulty getting timely repairs or replacement parts. Its Dutch entities were declared bankrupt in July 2023, and the company was acquired by Lavoie in August 2023.",
+   "lesson": "Proprietary parts lock in customers and lock in your repair costs too.",
+   "sources": [
+    {
+     "title": "Wikipedia: VanMoof",
+     "url": "https://en.wikipedia.org/wiki/VanMoof",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390994934",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "vine",
+   "name": "Vine",
+   "born": 2012,
+   "born_basis": "founded",
+   "died": 2017,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "acquired-and-shut",
+    "competition"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down",
+    "Outcompeted"
+   ],
+   "funding": null,
+   "obituary": "A six-second looping video app bought by Twitter four months after it was founded, for $30 million. It competed with Instagram and Snapchat; Twitter disabled uploads in October 2016 and shut Vine down in January 2017.",
+   "lesson": "A product inside a bigger company lives or dies by that company's priorities. If creators make your platform, give them a way to earn there.",
+   "sources": [
+    {
+     "title": "Wikipedia: Vine (service)",
+     "url": "https://en.wikipedia.org/wiki/Vine_(service)",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1392575591",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "volt-bank",
+   "name": "Volt Bank",
+   "born": 2017,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "Fintech & Crypto",
+   "country": "Australia",
+   "causes": [
+    "ran-out-of-cash",
+    "competition"
+   ],
+   "cause_labels": [
+    "Ran out of cash",
+    "Outcompeted"
+   ],
+   "funding": null,
+   "obituary": "Australia's first neobank to receive a restricted banking licence. In June 2022 it closed its deposit-taking business and returned its licence, citing funding issues.",
+   "lesson": "A banking licence needs capital to use. Neobanks compete with incumbents' cheap deposits.",
+   "sources": [
+    {
+     "title": "Wikipedia: Volt Bank",
+     "url": "https://en.wikipedia.org/wiki/Volt_Bank",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390962756",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "voyager-digital",
+   "name": "Voyager Digital",
+   "born": 2018,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "Fintech & Crypto",
+   "country": "United States",
+   "causes": [
+    "market-crash",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Market crash",
+    "Ran out of cash"
+   ],
+   "funding": null,
+   "obituary": "A crypto brokerage that collapsed in 2022 after Three Arrows Capital failed to repay loans totalling $666 million. FTX won an auction for the company with a bid of nearly $50 million, but FTX itself filed for bankruptcy that November.",
+   "lesson": "Lending customer assets to a single counterparty is a bet-the-company decision.",
+   "sources": [
+    {
+     "title": "Wikipedia: Voyager Digital",
+     "url": "https://en.wikipedia.org/wiki/Voyager_Digital",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390991359",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "webvan",
+   "name": "Webvan",
+   "born": 1996,
+   "born_basis": "founded",
+   "died": 2001,
+   "sector": "Food & Agriculture",
+   "country": "United States",
+   "causes": [
+    "premature-scaling",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "Premature scaling",
+    "Broken unit economics"
+   ],
+   "funding": {
+    "amount": 396000000,
+    "currency": "USD",
+    "usd": 396000000,
+    "quote": "In total, venture capitalists invested more than $396 million in Webvan.",
+    "label": "Venture total (more than)",
+    "source": "https://en.wikipedia.org/wiki/Webvan"
+   },
+   "obituary": "An online grocer that delivered within a 30-minute window of the customer's choosing and served ten US areas at its peak, after placing a $1 billion order with Bechtel to build its warehouses. It filed for bankruptcy in 2001 after three years of operation.",
+   "lesson": "Prove the economics in one city before you build infrastructure in ten.",
+   "sources": [
+    {
+     "title": "Wikipedia: Webvan",
+     "url": "https://en.wikipedia.org/wiki/Webvan",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390427738",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "wirecard",
+   "name": "Wirecard",
+   "born": 1999,
+   "born_basis": "founded",
+   "died": 2020,
+   "sector": "Fintech & Crypto",
+   "country": "Germany",
+   "causes": [
+    "fraud"
+   ],
+   "cause_labels": [
+    "Fraud & misconduct"
+   ],
+   "funding": null,
+   "obituary": "A German payments processor that rose into the DAX index. In June 2020 it reported that €1.9 billion in cash was missing and filed for insolvency; former CEO Markus Braun was charged with fraud in 2022.",
+   "lesson": "When short-sellers and journalists keep raising the same question, answer it with evidence, not lawsuits.",
+   "sources": [
+    {
+     "title": "Wikipedia: Wirecard",
+     "url": "https://en.wikipedia.org/wiki/Wirecard",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1393126489",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "wonga",
+   "name": "Wonga",
+   "born": 2006,
+   "born_basis": "founded",
+   "died": 2018,
+   "sector": "Fintech & Crypto",
+   "country": "United Kingdom",
+   "causes": [
+    "regulation"
+   ],
+   "cause_labels": [
+    "Regulation & legal"
+   ],
+   "funding": {
+    "amount": 73000000,
+    "currency": "GBP",
+    "usd": 92710000,
+    "quote": "A third round of funding was completed in 2011, for £73m",
+    "label": "Round (2011)",
+    "source": "https://en.wikipedia.org/wiki/Wonga.com"
+   },
+   "obituary": "A British payday lender offering short-term, high-cost loans online. Scrutiny from the Financial Conduct Authority, losses from 2015 and a surge of customer compensation claims ended in administration on 30 August 2018.",
+   "lesson": "A model that depends on regulators looking away is on borrowed time.",
+   "sources": [
+    {
+     "title": "Wikipedia: Wonga.com",
+     "url": "https://en.wikipedia.org/wiki/Wonga.com",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390900660",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "wunderlist",
+   "name": "Wunderlist",
+   "born": 2011,
+   "born_basis": "founded",
+   "died": 2020,
+   "sector": "Enterprise & Dev Tools",
+   "country": "Germany",
+   "causes": [
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "Acquired, then shut down"
+   ],
+   "funding": {
+    "amount": 19000000,
+    "currency": "USD",
+    "usd": 19000000,
+    "quote": "$19 million (~$25.9 million in 2025) was raised in a Series B round led by Sequoia Capital",
+    "label": "Series B",
+    "source": "https://en.wikipedia.org/wiki/Wunderlist"
+   },
+   "obituary": "A popular to-do app from Berlin's 6Wunderkinder, acquired by Microsoft in 2015 when it had over 13 million users. Microsoft replaced it with Microsoft To Do and shut it down.",
+   "lesson": "Users do not come with the acquisition. Migrations lose people.",
+   "sources": [
+    {
+     "title": "Wikipedia: Wunderlist",
+     "url": "https://en.wikipedia.org/wiki/Wunderlist",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1392432763",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "yik-yak",
+   "name": "Yik Yak",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2017,
+   "sector": "Social & Consumer Apps",
+   "country": "United States",
+   "causes": [
+    "no-market-need",
+    "pivot-gone-wrong"
+   ],
+   "cause_labels": [
+    "No market need",
+    "Pivot gone wrong"
+   ],
+   "funding": {
+    "amount": 60000000,
+    "currency": "USD",
+    "usd": 60000000,
+    "quote": "During the fall of 2014, with exponential user growth, Yik Yak secured over $60 million from Sequoia Capital and other investors.",
+    "label": "One reported round (2014)",
+    "source": "https://en.wikipedia.org/wiki/Yik_Yak"
+   },
+   "obituary": "A location-based anonymous message board for college students that reached a valuation of over $350 million less than a year after launch. In 2015 it tried to curb cyber-bullying, including by making user handles mandatory (later made optional again). In April 2017 it announced it was shutting down due to declining popularity (the brand was relaunched in 2021).",
+   "lesson": "When you remove the feature that made people come, you need a stronger one ready to replace it.",
+   "sources": [
+    {
+     "title": "Wikipedia: Yik Yak",
+     "url": "https://en.wikipedia.org/wiki/Yik_Yak",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1393116939",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "zilingo",
+   "name": "Zilingo",
+   "born": 2015,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "E-commerce & Retail",
+   "country": "Singapore",
+   "causes": [
+    "founder-conflict",
+    "ran-out-of-cash"
+   ],
+   "cause_labels": [
+    "Founder conflict",
+    "Ran out of cash"
+   ],
+   "funding": {
+    "amount": 226000000,
+    "currency": "USD",
+    "usd": 226000000,
+    "quote": "In 2019, the company raised $226 million in a Series D round",
+    "label": "Series D",
+    "source": "https://en.wikipedia.org/wiki/Zilingo"
+   },
+   "obituary": "A Southeast Asian fashion e-commerce and supply-chain platform once valued close to $1 billion. It ceased operations in 2022 amid scandal and mismanagement and entered liquidation in February 2023.",
+   "lesson": "Boards need visibility into the numbers before a crisis, not during one.",
+   "sources": [
+    {
+     "title": "Wikipedia: Zilingo",
+     "url": "https://en.wikipedia.org/wiki/Zilingo",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390536401",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "zume",
+   "name": "Zume",
+   "born": 2015,
+   "born_basis": "founded",
+   "died": 2023,
+   "sector": "Food & Agriculture",
+   "country": "United States",
+   "causes": [
+    "pivot-gone-wrong",
+    "unit-economics"
+   ],
+   "cause_labels": [
+    "Pivot gone wrong",
+    "Broken unit economics"
+   ],
+   "funding": {
+    "amount": 375000000,
+    "currency": "USD",
+    "usd": 375000000,
+    "quote": "In November 2018, the company raised $375 million from SoftBank",
+    "label": "One round (2018)",
+    "source": "https://en.wikipedia.org/wiki/Zume"
+   },
+   "obituary": "Founded in 2015 as Zume Pizza, an automated pizza business. In 2020 it shifted to food packaging and delivery logistics, and it shut down in June 2023.",
+   "lesson": "A pivot away from your core story abandons the reason investors and customers came.",
+   "sources": [
+    {
+     "title": "Wikipedia: Zume",
+     "url": "https://en.wikipedia.org/wiki/Zume",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390948833",
+     "kind": "wikipedia"
+    }
+   ]
+  },
+  {
+   "slug": "zymergen",
+   "name": "Zymergen",
+   "born": 2013,
+   "born_basis": "founded",
+   "died": 2022,
+   "sector": "Health & Bio",
+   "country": "United States",
+   "causes": [
+    "product-failure",
+    "acquired-and-shut"
+   ],
+   "cause_labels": [
+    "Product failure",
+    "Acquired, then shut down"
+   ],
+   "funding": {
+    "amount": 400000000,
+    "currency": "USD",
+    "usd": 400000000,
+    "quote": "$400 million in 2018",
+    "label": "Round (2018)",
+    "source": "https://en.wikipedia.org/wiki/Zymergen"
+   },
+   "obituary": "An Emeryville biotech company that used machine learning to modify microbes that produce chemicals for manufacturing. It could not show that its process was safer and cheaper, as it claimed; shortly after going public in 2021 it was reported to be struggling with manufacturing and revenue, and in July 2022 Ginkgo Bioworks agreed to acquire it for $300 million.",
+   "lesson": "Lab results are not production results. Prove scale-up before you go public.",
+   "sources": [
+    {
+     "title": "Wikipedia: Zymergen",
+     "url": "https://en.wikipedia.org/wiki/Zymergen",
+     "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390987152",
+     "kind": "wikipedia"
+    }
+   ]
+  }
+ ]
+}

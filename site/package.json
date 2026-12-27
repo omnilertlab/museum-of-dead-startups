@@ -1,0 +1,20 @@
+{
+  "name": "museum-of-dead-startups",
+  "version": "1.0.0",
+  "description": "Static site generator for The Museum of Dead Startups",
+  "scripts": {
+    "build": "node build.mjs",
+    "shots": "node shots.mjs",
+    "lighthouse": "node lh.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "lighthouse": "^13.9.1",
+    "playwright": "^1.66.1"
+  },
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

@@ -1,0 +1,110 @@
+{
+ "ran-out-of-cash": {
+  "label": "Ran out of cash",
+  "short": "The money ran out before the business could stand on its own.",
+  "signs": [
+   "Runway under 9 months with no signed term sheet",
+   "Next round depends on a metric you have never hit",
+   "Fixed costs that cannot be cut within 30 days"
+  ]
+ },
+ "unit-economics": {
+  "label": "Broken unit economics",
+  "short": "Every sale lost money, so growth only made the hole deeper.",
+  "signs": [
+   "Contribution margin negative after the first year of a cohort",
+   "Growth driven by discounts or subsidies",
+   "Cost to serve falling slower than promised"
+  ]
+ },
+ "competition": {
+  "label": "Outcompeted",
+  "short": "A rival, often a bigger one, did the same thing better, cheaper or with more distribution.",
+  "signs": [
+   "A platform owner ships your core feature",
+   "Switching costs for your users are near zero",
+   "You win on price only"
+  ]
+ },
+ "no-market-need": {
+  "label": "No market need",
+  "short": "People liked the idea more than they needed the product.",
+  "signs": [
+   "Retention curves that never flatten",
+   "Usage driven by press, not by habit",
+   "Customers who would not be upset if you disappeared"
+  ]
+ },
+ "acquired-and-shut": {
+  "label": "Acquired, then shut down",
+  "short": "A buyer took the team or technology and closed the product.",
+  "signs": [
+   "One strategic partner is your main customer or funder",
+   "Your product is a feature of a larger company's roadmap",
+   "No plan for the product inside the buyer"
+  ]
+ },
+ "product-failure": {
+  "label": "Product failure",
+  "short": "The product did not work well enough, shipped too late, or not at all.",
+  "signs": [
+   "Ship dates slipping by quarters, not weeks",
+   "Pre-orders far ahead of manufacturing reality",
+   "Demos that cannot be reproduced by customers"
+  ]
+ },
+ "premature-scaling": {
+  "label": "Premature scaling",
+  "short": "Hiring, cities or factories grew faster than proof that the model worked.",
+  "signs": [
+   "Headcount growing faster than revenue",
+   "New markets opened before the first one is profitable",
+   "Capital spent on capacity before demand"
+  ]
+ },
+ "fraud": {
+  "label": "Fraud & misconduct",
+  "short": "Deception or misconduct was alleged or found by courts, regulators or the company's own board. Each exhibit says which.",
+  "signs": [
+   "Metrics that only founders can see",
+   "Board with no independent members",
+   "Customer money mixed with company money"
+  ]
+ },
+ "market-crash": {
+  "label": "Market crash",
+  "short": "A bubble burst or a downturn removed customers, funding or both.",
+  "signs": [
+   "Business model only works at today's interest rates or prices",
+   "Customers who are themselves venture-funded",
+   "Revenue tied to a single asset price"
+  ]
+ },
+ "regulation": {
+  "label": "Regulation & legal",
+  "short": "Rules, lawsuits or licences made the business impossible or uneconomic.",
+  "signs": [
+   "Model depends on a legal grey area",
+   "Regulator relationship handled only after a crisis",
+   "Reimbursement or licence not secured before launch"
+  ]
+ },
+ "pivot-gone-wrong": {
+  "label": "Pivot gone wrong",
+  "short": "A change of direction lost the old users without winning new ones.",
+  "signs": [
+   "Pivoting away from your only engaged users",
+   "Repeated pivots within 18 months",
+   "A new product that shares no customers with the old one"
+  ]
+ },
+ "founder-conflict": {
+  "label": "Founder conflict",
+  "short": "Disputes between founders, executives or the board broke the company.",
+  "signs": [
+   "Unclear decision rights between founders",
+   "Board seats split without a tie-break",
+   "Key executives leaving in clusters"
+  ]
+ }
+}
