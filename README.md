@@ -4,7 +4,8 @@ A quiet, sourced museum of 119 startups that died: what they built, how much the
 
 - **119 exhibits**, each with an obituary, a lesson, causes of death and sources
 - **Every founding year, closing year and funding quote checked** against a pinned source (see [FACT-CHECK.md](FACT-CHECK.md))
-- Filters by cause, sector, decade and money raised; "most money burned" sort; cause-of-death chart; random exhibit
+- Filters by cause, sector, decade and money raised, plus name search; "most money burned" sort; cause-of-death chart; deaths-by-year chart; random exhibit
+- **The wall**: every exhibit as a stone on a timeline by year of death, sized by money raised
 - Static, prerendered HTML with per-page meta, JSON-LD, Open Graph share images and a sitemap. Lighthouse 100 on performance, accessibility, best practices and SEO on the pages tested
 
 ## Repository layout
@@ -20,7 +21,8 @@ research/wiki.json        Wikipedia extracts pinned by revision (CC BY-SA 4.0)
 research/ext/sources.json verbatim excerpts of non-Wikipedia sources
 content/causes.json       the 12 causes of death and warning signs
 site/                     static site generator (Node), config.json holds site settings
-assets/fonts/             Instrument Serif and IBM Plex (SIL Open Font License)
+assets/fonts/             Bodoni Moda and Schibsted Grotesk TTFs for OG images (SIL Open Font License)
+site/public/fonts/        the same families, subset to Latin, as self-hosted WOFF2
 ```
 
 ## Build
